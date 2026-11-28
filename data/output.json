@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-11-28T08:25:08.377097+00:00",
+    "generated": "2026-11-28T20:32:21.323965+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,49 +23,19 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "37"
+      "value": "35"
     }
   ],
   "live_data": {
     "news_articles": [
       {
-        "title": "North Korea is expanding its original uranium enrichment facility, UN nuclear watchdog says",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0pQb29VWlZzMkpNU1VsWVZLRFpCa21XNnRtUVUxNUVBVS1vT0NNd0tjZzFCX011RWlWNGgxRlJoUHBmR1Z1c29tT0hrdmEwNXBRYTJZTmFIeFJNbUhVWkpRQldodUFzUDA1TE9MVFM5MEJ4RUtWTGtYOXpwajNqTUtaVDVrR3JTNWx6VlNjNW16ZHRLWnVB?oc=5",
-        "domain": "apnews.com",
-        "publisher": "AP News",
-        "publisher_url": "https://apnews.com",
+        "title": "Donalds pursues Florida nuclear power revival despite industry headwinds",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkk2OG5NT0lEXy1nTjBVVGZMbExid2NhSzBRV1hDa2c0cHBleUZtZDh0WWM3SHVDVHlSbjJ1TjB2QmFMb1labnVFNWNaN2hXWDE1WEVNWXpxUFBlWFZzR09mckVkRDN5WmVxNWRHTDVQbVRTOV9RS2FIYlZ3X2pUZFpCT05TS2M?oc=5",
+        "domain": "www.politico.com",
+        "publisher": "Politico",
+        "publisher_url": "https://www.politico.com",
         "language": "",
-        "seendate": "20261118T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IAEA expresses concern over Iranian underground uranium-enrichment plant",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTmNnWldjYVNZTG10SDdQaU5tdndhdXRIeUpOZUM0b3hFa3Y3djBtVHJpRndGZWJRa214TnFwLWp4MThHT2o5R0R4NHZBRDBENmVWV2ljZE1PdmZPcHhmMGhiXzMzVTR6TVJ1LTRETzNyX1NfbnRhUWs3QnR5M3pOTjdRS3VBQjdYckJINmJTMDVLam9kdWthRmpuOFpvQURVZzN6RlRjdDQ2WUJwN1FDbXJiUWQ4ZWZUWFJtdVNWMXVYVVRG?oc=5",
-        "domain": "www.thenationalnews.com",
-        "publisher": "The National",
-        "publisher_url": "https://www.thenationalnews.com",
-        "language": "",
-        "seendate": "20261113T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IAEA raises alarm over Iran's nuclear program as tanker hits mine in Strait of Hormuz",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxSlQzUVdMdEFCRGtOaUtGUWpOX2I2N3RScExYdXF3dVcteUZTN1dnemd1UDA1dThCWE5Ib1RfQ2JQRU9kVVhkWnZBbWFKclRvUDU4QTd3?oc=5",
-        "domain": "www.ynetnews.com",
-        "publisher": "Ynetnews",
-        "publisher_url": "https://www.ynetnews.com",
-        "language": "",
-        "seendate": "20261113T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IAEA says North Korea is expanding uranium-enrichment plant at Yongbyon",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0Q4Sk1xb2tRUUdUMHdVNm91OGZEeDMwTkV5dlFfTTI3QXB4RUFuUERvSmpIQXAxRVpiVENsUGt4eWE3My1EU3Jxa0hOY1pwVDlSVHJFVDFJZ0N5WEFZbnZfeDg3WUwzSUVnUkdoSE02SUZ2N2t0R3I2emNZampxMlJiaDFsZkpGc2FqcE1Tcll6TzFVZlVwRkpfNnM4Z2VuX1NESTBBSVpCSGVUT1pMbnN6YjViYzA?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261118T133852Z",
+        "seendate": "20261128T120000Z",
         "source": "GoogleNews"
       },
       {
@@ -79,16 +49,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Russian Atomic ASATs Could Spark Nuclear War, Blast Golden Dome Shield",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMVNmQzgyQWZ0THg2ejRnREhHNlBlRTFjVVpUWHFndG42eGlEVGNkeXl3MjFFVFk3V0MzRmV2bnlvRmZCMG95ODVmRHlsRk5oM0lqZEJ2dnJkWWZUZFZrVzNQUVR3eGNRLURURXg2THp5ZkR6aXlVM2RMZFNNX2xJV1hoaG9LekhDQW42N3NHTnlfRHNZZE9ickJybnJJNFdPQUlPSUJHTUFmMnFvWHZtM1h1VFc2QlBWVXFtQ3cwVGRsNDNBQlE?oc=5",
-        "domain": "www.forbes.com",
-        "publisher": "Forbes",
-        "publisher_url": "https://www.forbes.com",
-        "language": "",
-        "seendate": "20261127T225938Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUFTckJMcmM4c0l3Nm5hdjFjelhwNUdFM2p3a1pSVlFsR3ZhdWEzdlZnSi1scnFSd0YtWkxabXNBQzNqMjByT3psOVB6dEczWjkwenBpa0NxWndYX2tQWXJNWUp2SF9WT1pmUXR2dEl5cUJQYk5hRm5pRERCR0djcWttYWpRbGc?oc=5",
         "domain": "www.npr.org",
@@ -99,13 +59,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "First IAEA Fact-Finding Mission to Cabo Verde Maps Next Steps",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDBxNXRveVJWMGo1cURuVXk0M1VsaXlGM2J5QkRfUW9Td2JiSEhVNmFhdWtORFRCZDhnWXloYkNTMmlMWEZZYnNxYTZvVXBULVo1SWMwNzQ5LTVJOXllbGhTTEczUnBEOTVSWmFuNVVmVnoyRjFWazJQMEpDNFpWdTVjbXR6MVRwa3Ric1h5c0NsWVpRSjVZenB2UE5tNjA?oc=5",
+        "title": "Russian Atomic ASATs Could Spark Nuclear War, Blast Golden Dome Shield",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMVNmQzgyQWZ0THg2ejRnREhHNlBlRTFjVVpUWHFndG42eGlEVGNkeXl3MjFFVFk3V0MzRmV2bnlvRmZCMG95ODVmRHlsRk5oM0lqZEJ2dnJkWWZUZFZrVzNQUVR3eGNRLURURXg2THp5ZkR6aXlVM2RMZFNNX2xJV1hoaG9LekhDQW42N3NHTnlfRHNZZE9ickJybnJJNFdPQUlPSUJHTUFmMnFvWHZtM1h1VFc2QlBWVXFtQ3cwVGRsNDNBQlE?oc=5",
+        "domain": "www.forbes.com",
+        "publisher": "Forbes",
+        "publisher_url": "https://www.forbes.com",
+        "language": "",
+        "seendate": "20261127T225938Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Update 377 – IAEA Director General Statement on Situation in Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWx4WTZkVld2UnBHQ3FPVlFaSjJiTzVqRXM0RjJkOWxnYlM3dU9ucTFuQm5pa3FhaFRvM1hYSTNTSi10aU8tZXk0c0JBNHQ2TTFtQ2RubF9QZzczOGpTdDBWOWhxOFJSSkVwb0Z4VHcwR0hDbVA2M25sVTNqYmxsZkpqS2xhVlNHQUpxamRVeXNVQXVnQnJDaXNzZ0FDNmdkVnFzbE5COUVyOXVtZnV3Rw?oc=5",
         "domain": "www.iaea.org",
         "publisher": "International Atomic Energy Agency",
-        "publisher_url": "https://www.iaea.org",
+        "publisher_url": "http://www.iaea.org",
         "language": "",
-        "seendate": "20261127T145525Z",
+        "seendate": "20261126T160000Z",
         "source": "GoogleNews"
       },
       {
@@ -116,16 +86,6 @@
         "publisher_url": "https://www.nasa.gov",
         "language": "",
         "seendate": "20261123T172350Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "World Nuclear Outlook Report 2026 Full Document",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSkZnY25hSTdUNmswTm1ybVZsMS1wMHctTjg3dVJmWXc1VVZlVGNIWlktVjRwMUVhYnZoVHBNTmNMbkpmQ0pzeFNyNXpBa2dkTUpvWTVrS0RaMndJWTlxcEV3RTVSaC1fQVNkamFxVjRoRGpUcGNrVW5xRHNJcUhMbnhCSHZsa2JxRGlOWFR1RWVYUW9rU3ZTXzdYVWhvb0RxTl80TlZJOUh5cmJYc0VXdW5mQ3ZHdUxYRGNRZW9sS19wNjRqa1p4dVFPNA?oc=5",
-        "domain": "world-nuclear.org",
-        "publisher": "World Nuclear Association",
-        "publisher_url": "https://world-nuclear.org",
-        "language": "",
-        "seendate": "20261123T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -149,23 +109,33 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Upcoming first Review Conference will strengthen the UN Treaty on the Prohibition of Nuclear Weapons",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWZnNVR6NU9VXzRZaGRoYS1uaXlHVmdTd21jZ21leWhEbWthODczbHloeXhFZDVnTWU4X3hZenpiX2lLaVREQ0M5c2tfUHJyOVhnalB6M3A4QjhYZkxnZHcwZWJPUDRINkZORmROX0NxQlJnX0pmVFlSWGFta25RaVVoTGEta3hUSS1NM0VBaVVZek9mTzM0b2VYbFNKUzJpU1UwUUVUZ2U5Sm1TTkh2dExZT3RXdC1vaE9oek9ZTQ?oc=5",
-        "domain": "www.icanw.org",
-        "publisher": "International Campaign to Abolish Nuclear Weapons",
-        "publisher_url": "https://www.icanw.org",
+        "title": "World Nuclear Outlook Report 2026 Full Document",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSkZnY25hSTdUNmswTm1ybVZsMS1wMHctTjg3dVJmWXc1VVZlVGNIWlktVjRwMUVhYnZoVHBNTmNMbkpmQ0pzeFNyNXpBa2dkTUpvWTVrS0RaMndJWTlxcEV3RTVSaC1fQVNkamFxVjRoRGpUcGNrVW5xRHNJcUhMbnhCSHZsa2JxRGlOWFR1RWVYUW9rU3ZTXzdYVWhvb0RxTl80TlZJOUh5cmJYc0VXdW5mQ3ZHdUxYRGNRZW9sS19wNjRqa1p4dVFPNA?oc=5",
+        "domain": "world-nuclear.org",
+        "publisher": "World Nuclear Association",
+        "publisher_url": "https://world-nuclear.org",
         "language": "",
-        "seendate": "20261127T222336Z",
+        "seendate": "20261123T080000Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Russia puts 13,800-ton nuclear submarine with hypersonic Zircon missiles into service",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ1M0V1hoYVh3ci10NUl5eklQQUduZE1SNFktRUY5YXNXVW9EejdPWHM3bWNpZ3VfRmU3dWptcWgtV29BMFFxcEpFYUlXYmFaZUdjX2hVdUF6OVI4MWdIaEl1cGMwUENpbVVQRU1Od3BkOUpSb21fUnNidVVxU0VmVEZycUVNaEt4clVRTjRzc3ZZT0UycnVVVjZXS1BHZ0FXLUE?oc=5",
-        "domain": "interestingengineering.com",
-        "publisher": "Interesting Engineering",
-        "publisher_url": "https://interestingengineering.com",
+        "title": "2026 ELECTIONS Nuclear power referendum passes",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HSDRtRV8yT3ZIYmc1c2ZBX0V6UUV6cktOOU1jTTYyNWFKbFV4SWljYXJ6UVZfTDZDYXFkWm96UHhncThUQXFPNVdRamRJTTZqZlhDWjF1MA?oc=5",
+        "domain": "focustaiwan.tw",
+        "publisher": "Focus Taiwan",
+        "publisher_url": "https://focustaiwan.tw",
         "language": "",
-        "seendate": "20261128T040100Z",
+        "seendate": "20261128T142900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Taiwan Voters Back Nuclear Revival in Referendum to End Phaseout",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEZMeG4zeE9HMzJHaG4yNnpQYWlwQTJ6VHRmN2RwcnVmRnJkNDczZ0RiZXIyM2tjbTdRakR2aS1MX1ZfLS1PcmJ2UmNDMVFtSDNyNG5ZTFYyXzNtZUdPUHNXWmVybzhyOTJWd1hhTnBNYUlPbll1UnBlQXBQZ0t5NzlWS0pvOEExelRDLVgycHBtNFd3RUhNdktxaTRMUExYSmtSN3JBV0dhc201UjAxejg3OExZUQ?oc=5",
+        "domain": "www.bloomberg.com",
+        "publisher": "Bloomberg.com",
+        "publisher_url": "https://www.bloomberg.com",
+        "language": "",
+        "seendate": "20261128T141323Z",
         "source": "GoogleNews"
       },
       {
@@ -179,23 +149,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "IAEA seeks fresh local ceasefire for Zaporizhzhia power line repairs",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMm0zODB5WE9aekJoNFp1NTJrczBaazhKamdtejBaWjhiX2IwWll6UGo3U1lMa0lINlFUWFcwbXdlazJFcVZJeTJ5cEl3Y1RqS2lVOHFpQzgxMWZqdDR3Z240di12dHJZdnl1VEZwVWtxNzlTMGhrYldLMU9kRlh3RHkxYWNsaExlLXVXLVdTRUNPYV9Mc0duUGlOY1RRckY5SHZ6b0xyc1BtYi1z?oc=5",
-        "domain": "world-nuclear-news.org",
-        "publisher": "World Nuclear News",
-        "publisher_url": "https://world-nuclear-news.org",
+        "title": "Nuclear New Hampshire: How atomic energy projects can be more attractive in New England",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdmFpdGlBRjFTTTJ4bTFpZXRCeVJvWG9kUkRLc3hrenJhYjh5eGxTOGJ3ZkFOMGhfTk5tTmp0UGd1MnY1V2dDelJTQXVtQjdvbmJTNWlXM2Y3VUxNanlxbmFCM1pwTWhuejF1Tzc2RC1MTjA2Sm92b0hIRXp4cDNfckQyZTFLR2RKcFE?oc=5",
+        "domain": "www.concordmonitor.com",
+        "publisher": "Concord Monitor",
+        "publisher_url": "https://www.concordmonitor.com",
         "language": "",
-        "seendate": "20261127T154140Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US backs IAEA authority to negotiate South Korean submarine safeguards after China objects",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoMnlZMUpMbEItX0JuRmdhOUVadGp5aEdFczhvVERsNUtaSmpLb0xLbmU1VENINTdGSVhSV3VCUlFWZ2hVOHdLZTJvb05zTjTSAVJBVV95cUxPV2drWjlaa0FWT2Zjb0tKVTVKUDFrcUZFbFpfWGxzVndpTDVnSnVJLWh6R0t2Z3RwY1IwWE92TnE4MUNKMFNPQUE3Wl96UkN0RGVn?oc=5",
-        "domain": "www.voanews.com",
-        "publisher": "VOA - Voice of America English News",
-        "publisher_url": "https://www.voanews.com",
-        "language": "",
-        "seendate": "20261127T213454Z",
+        "seendate": "20261128T130000Z",
         "source": "GoogleNews"
       },
       {
@@ -209,73 +169,33 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUEFxTF85S2lWaFRwVDdNdm01RDc4bjZHMUxZSC1LNnNReU1QSFV0WkMtbEIxUUQtc0Iwel9WRWhFc2xxVC1rVlJ0X0FaVl8ybTd4Z29rMEpIVzRfOXF5LW5CMmpOSGc0c0NOb2tDcWw4Vm5lc2l3d05QVmhtTnZuc05hbnBRS1ZUaWlBcjg3Z05jeFpBM0VSMTVsQzVXZ1BrbDVHbEoxd2ZaZWJqMm9hLUFpdXdBbmMw0gG-AUFVX3lxTE1Wa2J5VW5zb1pWQWFCOGMtYkV1Rzc0UVloOWhNM1NBVWp5aExXS3hCRHJsUl9iX2pCNFN6MGkzSTByMGloQUxrVnlOTUw4Nk41V3dmT1lDWXVzNG9vV2RwclV4V3VBQmVGcElOSVhXN0lRS0QxdmtZQ3Y0Tlg5UkRvM1RCYzA3Tk1Yd0xWTXBzcGppYTAxUWx4OGtoQi1xVGk2WEo0cE03X1BhM1loa0swamFQdFdIdk16NHZXR3c?oc=5",
+        "title": "Putin showed ‘restraint’ by not using nuclear weapons, Kushner says",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmxHNG8yMUYwNjBTRjdFV3ROOWdqaWgzWDQwNER5YXVUSW9VYjIwM2lmMld0U045S1NodU53OE9rb085dzVYR2ZPYlZ5TGhScXFUajE3VVpJY2hpcWF3empNMTl2ZnNGbm9YX3FxalJCbHdjaEFXQUdfRkl1NkFkZy1Ca3I0aHdP?oc=5",
+        "domain": "www.cnn.com",
+        "publisher": "CNN",
+        "publisher_url": "https://www.cnn.com",
+        "language": "",
+        "seendate": "20261126T113653Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Putin unveils new nuclear submarine",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2F4NlZNQ2dtdVYxRDc5Z2IzeFpUSXFEZDVxa0YyejBCd2pGa196cVBiUEd3OUMwR2s5TER1blBtam5SSjNuVjRiSW1weFNLcENnVkNuSHNpUnhNVHpWUlM0ZE5oZVgxN0poSkhneVFwd0xYRzFRVmpBODR1QnpSalJCczVwLVEwZHhTR1piQ2fSAZYBQVVfeXFMTjBObS1yX0s1MHVyRGVVZmUyUVpBQTl6dFQ4bkg2ajIzTmh6SDlSMXBrTnJmYVdYaTRwWWFvM0ZodFpwNnprTkxGaFc1MUNidU5HVDVCa2l0OF9wS0tyajFuanBnazEzS0hsc2Z2cGlHeDFZTHNtNjFneDZJSXRrNWlDZlUxSGZoMEpZNkRKYWRtTjdWODd3?oc=5",
         "domain": "www.aljazeera.com",
         "publisher": "Al Jazeera",
         "publisher_url": "https://www.aljazeera.com",
         "language": "",
-        "seendate": "20261127T205737Z",
+        "seendate": "20261128T134220Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Update 377 – IAEA Director General Statement on Situation in Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWx4WTZkVld2UnBHQ3FPVlFaSjJiTzVqRXM0RjJkOWxnYlM3dU9ucTFuQm5pa3FhaFRvM1hYSTNTSi10aU8tZXk0c0JBNHQ2TTFtQ2RubF9QZzczOGpTdDBWOWhxOFJSSkVwb0Z4VHcwR0hDbVA2M25sVTNqYmxsZkpqS2xhVlNHQUpxamRVeXNVQXVnQnJDaXNzZ0FDNmdkVnFzbE5COUVyOXVtZnV3Rw?oc=5",
+        "title": "IAEA Visitor Centre Launches Pilot Programme for High Schools",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcFlYb0JBSzQyMWV5YzJXYkRwdFlqemhFbGtfVXhjaFZHLXlvRS1BY2dPQTRacFlHNlVXYTYxT241bWxNZHN5X3hDalEwaUR6U0d6TXI1RjVlNmFHVXlTbnRyREdEaWJ5eGNFUVJjeEZieXVYbGVPeDRBbzNITUdGaFd5ZHBqcy1MVlRIOGFkaFBybXlsYW9BUi1WOUFJZw?oc=5",
         "domain": "www.iaea.org",
         "publisher": "International Atomic Energy Agency",
         "publisher_url": "http://www.iaea.org",
         "language": "",
-        "seendate": "20261126T160000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Decommissioning projects in Germany and Switzerland near completion",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmZNMWdhYzZOUk9RY1NKVWtDbENwWkpaS2xLbUt4N0M1eTROZndCS2xGdDRudmEzdlJpcmd5dW9qQ0JIczFVMG0wZm9BTE1rTVBGT19hX3ZjVXZESThqZm80TFdIeUR0VlhLYW02Wk9jT2otcUYxNDRuYnBWWlRVNF94bnhVNnFzZWpETERoNVEyUUg2RFBkSlJMYVMtekF0ZXNiaV9YQmtSeTA?oc=5",
-        "domain": "world-nuclear-news.org",
-        "publisher": "World Nuclear News",
-        "publisher_url": "https://world-nuclear-news.org",
-        "language": "",
-        "seendate": "20261127T214124Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IAEA SMR School in the Republic of Korea Highlights Pathways to Deployment",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUJNNzN5Qko0eHFJNHcwSmZtRlAtamlzSklVOTdhakdYOHZucnRRVUtETVk5Z0toR2NJUGVnOVRaa1JxcVZpT3NQTXVyTWVjOW51bGU0bFN2SmtCWl84bElGUlFNSGdRZHRBSHVqbk9oYzJwSUlWR1B1YmVKN3BkR1dwc3NJMXNDUWtsaGtFS0k4Y2xzUzFnYVF4X3ZETUozcWxkd3FTYlVrQ2NKcnQ3bQ?oc=5",
-        "domain": "www.iaea.org",
-        "publisher": "International Atomic Energy Agency",
-        "publisher_url": "https://www.iaea.org",
-        "language": "",
-        "seendate": "20261127T140233Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IAEA AT COP31",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Zb0ZPM3dXTjNfaVBIZl9QV21PR05mcnVremR0SGh4WW1LcFVmRGRUTXFRQi1oZnFkNlEzbXdfSGxWWTlxUldwUThweWZpWDBSaEF0aC0yLWJVSUdzcFlMTWZTN0gwU1VMY28tQ1BVSnU?oc=5",
-        "domain": "www.iaea.org",
-        "publisher": "International Atomic Energy Agency",
-        "publisher_url": "https://www.iaea.org",
-        "language": "",
-        "seendate": "20261127T134633Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IAEA Publications: Nuclear Knowledge at Your Fingertips",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUs3bnA3LVFrMU9RVm1EY2FuZWJ5TGpIMC01OWxud0hxMjNTeVZmVjVUSXRkY3BNUE1sUHRjSUhoWmpVMmpaeWRxWEhhek1wUUNGa1pYWWFPVmFuYXJuXzNtM05fLUZCMG45NUNyWUpnUFJxYlMzM0sxNDRVcnJVUU1nYWpaVWg4dnFrN3lLUkZQYnZY?oc=5",
-        "domain": "www.iaea.org",
-        "publisher": "International Atomic Energy Agency",
-        "publisher_url": "http://www.iaea.org",
-        "language": "",
-        "seendate": "20261125T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Should space data centers run on solar panels, nuclear reactors or both?",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3eGVZRnpyTmV0S2FvN3haUHFFNTYxT0ZweDZOMnN0TDQ5YXZRUUd5X3d3RGFQLVdqOUV2c0V1M2k0cHFpcXU5ZnRqQkRTTFg2Q2N1aGYwYXVjZ2xSd2hFY0hGMlF2enJPVENfNFp1VWZIWWp0V0w4cA?oc=5",
-        "domain": "phys.org",
-        "publisher": "Phys.org",
-        "publisher_url": "https://phys.org",
-        "language": "",
-        "seendate": "20261128T014001Z",
+        "seendate": "20261126T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -289,13 +209,33 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Putin showed ‘restraint’ by not using nuclear weapons, Kushner says",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmxHNG8yMUYwNjBTRjdFV3ROOWdqaWgzWDQwNER5YXVUSW9VYjIwM2lmMld0U045S1NodU53OE9rb085dzVYR2ZPYlZ5TGhScXFUajE3VVpJY2hpcWF3empNMTl2ZnNGbm9YX3FxalJCbHdjaEFXQUdfRkl1NkFkZy1Ca3I0aHdP?oc=5",
-        "domain": "www.cnn.com",
-        "publisher": "CNN",
-        "publisher_url": "https://www.cnn.com",
+        "title": "IAEA Publications: Nuclear Knowledge at Your Fingertips",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUs3bnA3LVFrMU9RVm1EY2FuZWJ5TGpIMC01OWxud0hxMjNTeVZmVjVUSXRkY3BNUE1sUHRjSUhoWmpVMmpaeWRxWEhhek1wUUNGa1pYWWFPVmFuYXJuXzNtM05fLUZCMG45NUNyWUpnUFJxYlMzM0sxNDRVcnJVUU1nYWpaVWg4dnFrN3lLUkZQYnZY?oc=5",
+        "domain": "www.iaea.org",
+        "publisher": "International Atomic Energy Agency",
+        "publisher_url": "http://www.iaea.org",
         "language": "",
-        "seendate": "20261126T113653Z",
+        "seendate": "20261125T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUEFxTF85S2lWaFRwVDdNdm01RDc4bjZHMUxZSC1LNnNReU1QSFV0WkMtbEIxUUQtc0Iwel9WRWhFc2xxVC1rVlJ0X0FaVl8ybTd4Z29rMEpIVzRfOXF5LW5CMmpOSGc0c0NOb2tDcWw4Vm5lc2l3d05QVmhtTnZuc05hbnBRS1ZUaWlBcjg3Z05jeFpBM0VSMTVsQzVXZ1BrbDVHbEoxd2ZaZWJqMm9hLUFpdXdBbmMw0gG-AUFVX3lxTE1Wa2J5VW5zb1pWQWFCOGMtYkV1Rzc0UVloOWhNM1NBVWp5aExXS3hCRHJsUl9iX2pCNFN6MGkzSTByMGloQUxrVnlOTUw4Nk41V3dmT1lDWXVzNG9vV2RwclV4V3VBQmVGcElOSVhXN0lRS0QxdmtZQ3Y0Tlg5UkRvM1RCYzA3Tk1Yd0xWTXBzcGppYTAxUWx4OGtoQi1xVGk2WEo0cE03X1BhM1loa0swamFQdFdIdk16NHZXR3c?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
+        "language": "",
+        "seendate": "20261127T205737Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "First IAEA Fact-Finding Mission to Cabo Verde Maps Next Steps",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDBxNXRveVJWMGo1cURuVXk0M1VsaXlGM2J5QkRfUW9Td2JiSEhVNmFhdWtORFRCZDhnWXloYkNTMmlMWEZZYnNxYTZvVXBULVo1SWMwNzQ5LTVJOXllbGhTTEczUnBEOTVSWmFuNVVmVnoyRjFWazJQMEpDNFpWdTVjbXR6MVRwa3Ric1h5c0NsWVpRSjVZenB2UE5tNjA?oc=5",
+        "domain": "www.iaea.org",
+        "publisher": "International Atomic Energy Agency",
+        "publisher_url": "https://www.iaea.org",
+        "language": "",
+        "seendate": "20261127T145525Z",
         "source": "GoogleNews"
       },
       {
@@ -319,6 +259,16 @@
         "source": "GoogleNews"
       },
       {
+        "title": "US Navy pushes ahead with submarine-launched nuclear cruise missile programme",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWFlmVjh5dXlCSXV5WDEwNGNzTElQNWZSRE5fMExjdzRicmpJbUJ5cDhkbnY2OFdJOEdONGUwczVmbHF3cWJ4UmlvSmctTUxlTGxJRGFwRXRWSnhEMUJ6Y0prRDg3eUlVUXNUNk1IWUJyZkVWU1A4bUV1QTg3UjhvakM4Y3NRMHIzT0ZHTVNTb1lNRTY4VVFmTDZlRjl1TDkxWHJUS3NNOGxjOEJLdHZhUERONzcyTUJyQzF5dE9IZ09aUzV1SUpUddIByAFBVV95cUxORlFtVmVGRVlyNFFELXhEZWtVRHMyTl9FS2UwQ0VYZWp3TS0tNzgxdmQ4am50Uk1SSWFZYU5mSW55RTVkdnh2eTFsRG5DT0xnWEl3RFU5VnQtZS05NEpjV01ldmRsNGJ3MlZ3LVhobzRIR0VlN0lONUxFb3hPblVQRG5jbl8zZ3MxVDQ1RjFWd3V1eEVaTVhMaldRN2FIRTNtNG01Vlhkblc5czZKd0NKZ1R0bkF5dzBnSTBzM1ZBSEZ4SmRuX3Yzag?oc=5",
+        "domain": "www.scmp.com",
+        "publisher": "South China Morning Post",
+        "publisher_url": "https://www.scmp.com",
+        "language": "",
+        "seendate": "20261128T120017Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "EXCLUSIVE: Risk of nuclear accident in Ukraine increasing this winter, atomic safety regulators say",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRjlIbUpKS3NfVi1Oai13Y213OWJ4S0FkU0RIa1hDU1o2ZHBBN05zUXRKQnFZUDlXZ1hhbUxGS2wwUUJIbEVRSmNsSXFRNk10dEhIS0NuWVFHSHBPRFNxUUluT0ZZRlByUVhGajRMcWUxQlBkazFwU0hvYUthYlZGRzdEQTdrNnl4cDJWeEIzZWtaYnc0UUFMTk03QldsOHZiZGNTRTlmRWNrcVpIWHg5UGMzcDRINkF4cG1ZTExsZktQSjlTNm91Vg?oc=5",
         "domain": "www.reuters.com",
@@ -329,23 +279,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Japan expected to push for debate on nuclear subs in security document revisions",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSjk5bGw5RlNSQ3JacXozQnhRZzRZbWMteXJ6cldFZ3B0QnpRYlM4N2lySUcta05IQnVPZlgwREl0aTlEdmx2T0x6dHVObEt5eHJZR3JPOVFlcGJBVFAtUzdhVkxjTTlRNDVVUkhsMFRIMGhwM0lVTGwzS3Nud1Bybll5bkxUSndHOHU5NWZlQVFUcUcwQUc3aldvWQ?oc=5",
-        "domain": "www.japantimes.co.jp",
-        "publisher": "The Japan Times",
-        "publisher_url": "https://www.japantimes.co.jp",
+        "title": "How fission fuels the grid as a giant teakettle",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKOHdPcG56cVRxQ0Y1ckF3NzRjczFiVHFpTUpEdWJMQkdTbG9FalZFbm1sZ0R6X3lXdHRwTXEzbkNWR0NMRWw4ckhCUlVQbnd0T1dtcGRTZms5V1l0U2FXLXpYZjB4d1VNcGxPdnBXdTRwTFRU?oc=5",
+        "domain": "www.concordmonitor.com",
+        "publisher": "Concord Monitor",
+        "publisher_url": "https://www.concordmonitor.com",
         "language": "",
-        "seendate": "20261128T054800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Putin has 'shown restraint' by not using nuclear weapons in Ukraine, Kushner says",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOODR2ajBzRFlGcHF5aGRJcDFBcFIxaHhLZGJaQWFwdGgwakQzbHpfLXJrSnJyV09QZlpWellRRkpZUG1vaDB5M0NJZmFJdzAxbURUUkQ5MXcxUHhGbUQyMVNnakJXc0JvSnJDTWZ2VTRQWVNSUnRZdDVnV3ZaT0FEdEdkT1lEZ2R3dmdlaThDWDgyNWZFNGxzdWlLMVRVclJXS1RmOVIxR0IxcHBvODJzMllVXzRTaGctNmF4OXh5eDhkS2E3?oc=5",
-        "domain": "www.usatoday.com",
-        "publisher": "USA Today",
-        "publisher_url": "https://www.usatoday.com",
-        "language": "",
-        "seendate": "20261127T134500Z",
+        "seendate": "20261128T150000Z",
         "source": "GoogleNews"
       },
       {
@@ -359,13 +299,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Risk of Russia launching a nuclear weapon into space within two months deemed serious",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPa3V5eVZ2Q3N6cldfWjNfMXlxaHdWTVF6UDBsSVhWYmZDdmdfWEZkdnhpLXBZUWRCZU1rVmpBMVAtOXBieDl0b2JoRHdmYncyZmlsVEF2WEd4TEszNHZFQ0h5S2x2UzYyTDRQeHBwVmZYNVdvOHVQTVNaMFA2RXlxcW1WQWd4V2dwMFhjOTNpMndwLU95RzJIVkFqRlN1MXk3bEpJZlBGQTRfbnN6X1BNU3dPV1JicjFScjRoTmdZenZzLVZvTU40aEdUM1ZpVXVPNkVmZ3FQd05sOVphTm9fVy0wd0tWZldMQ010b3lUenU?oc=5",
-        "domain": "www.lemonde.fr",
-        "publisher": "Le Monde.fr",
-        "publisher_url": "https://www.lemonde.fr",
+        "title": "IAEA SMR School in the Republic of Korea Highlights Pathways to Deployment",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUJNNzN5Qko0eHFJNHcwSmZtRlAtamlzSklVOTdhakdYOHZucnRRVUtETVk5Z0toR2NJUGVnOVRaa1JxcVZpT3NQTXVyTWVjOW51bGU0bFN2SmtCWl84bElGUlFNSGdRZHRBSHVqbk9oYzJwSUlWR1B1YmVKN3BkR1dwc3NJMXNDUWtsaGtFS0k4Y2xzUzFnYVF4X3ZETUozcWxkd3FTYlVrQ2NKcnQ3bQ?oc=5",
+        "domain": "www.iaea.org",
+        "publisher": "International Atomic Energy Agency",
+        "publisher_url": "https://www.iaea.org",
         "language": "",
-        "seendate": "20261125T224322Z",
+        "seendate": "20261127T140233Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Russia puts 13,800-ton nuclear submarine with hypersonic Zircon missiles into service",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ1M0V1hoYVh3ci10NUl5eklQQUduZE1SNFktRUY5YXNXVW9EejdPWHM3bWNpZ3VfRmU3dWptcWgtV29BMFFxcEpFYUlXYmFaZUdjX2hVdUF6OVI4MWdIaEl1cGMwUENpbVVQRU1Od3BkOUpSb21fUnNidVVxU0VmVEZycUVNaEt4clVRTjRzc3ZZT0UycnVVVjZXS1BHZ0FXLUE?oc=5",
+        "domain": "interestingengineering.com",
+        "publisher": "Interesting Engineering",
+        "publisher_url": "https://interestingengineering.com",
+        "language": "",
+        "seendate": "20261128T040100Z",
         "source": "GoogleNews"
       },
       {
@@ -379,133 +329,53 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Iran cries wolf over nuclear treaty withdrawal",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSU3hPSV9VTllBQzNKbS1LYnFGczRUd3A5cjRhb1BsZEJDeUNFSVBvV0RfU1k1Y0RMMEJERFd2TkhJREhvVDdPUDVaZkc5cjRpSFE?oc=5",
-        "domain": "www.iranintl.com",
-        "publisher": "Iran International",
-        "publisher_url": "https://www.iranintl.com",
+        "title": "Oklo vs. NuScale Power: Which Nuclear Stock Will Rise 100% First?",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQVdwaHdtelczTHJTNXh4SDV3VERHLW44ZnNVV2sxSVVMd0NHT3hMZXQ0UTI1VjRmeG9mWkRSRUxIOEc5SlpNSkNhcHdtR0VIWmZEQ2JZTEg0T3Mwb3ZCMm1GQnJ1dWxkZVRaaFJycU9GYjEyaVB4alNsUXdyR1VWaENpbVFwOWg2N2d5LTFTV2hrRDl2NTF4Ni1JdzhLMUtrRm9fYTZvWQ?oc=5",
+        "domain": "www.fool.com",
+        "publisher": "The Motley Fool",
+        "publisher_url": "https://www.fool.com",
         "language": "",
-        "seendate": "20261128T035720Z",
+        "seendate": "20261128T115002Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Trump’s Saudi nuclear deal faces Senate test as Democrats challenge safeguards",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX0xpbVlvMEQtVUhLelBYRmQ1QWw1RHNMcjlRekhIaHpFYmxsVy1MSWx5RzZVdkVrUUVxajBXak9LbkVBYmUzNmJvbXBxS205MmItLW1oaUtKakRmMVh5QTlBelpvUzJUak9vVjZkR2VOVjZ1QURRa1VyM0FXb3JGUEt1NWVzeVFzQ0VjNU05MWdERnpWZ1hoNVFfMVRvWlFFc2k1c0hZaTBwdDZ4bXRJdlJVSjFKa1plZFVv?oc=5",
-        "domain": "www.al-monitor.com",
-        "publisher": "Al-Monitor",
-        "publisher_url": "https://www.al-monitor.com",
+        "title": "Should space data centers run on solar panels, nuclear reactors or both?",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3eGVZRnpyTmV0S2FvN3haUHFFNTYxT0ZweDZOMnN0TDQ5YXZRUUd5X3d3RGFQLVdqOUV2c0V1M2k0cHFpcXU5ZnRqQkRTTFg2Q2N1aGYwYXVjZ2xSd2hFY0hGMlF2enJPVENfNFp1VWZIWWp0V0w4cA?oc=5",
+        "domain": "phys.org",
+        "publisher": "Phys.org",
+        "publisher_url": "https://phys.org",
         "language": "",
-        "seendate": "20261127T140236Z",
+        "seendate": "20261128T014001Z",
         "source": "GoogleNews"
       },
       {
-        "title": "How Russia Uses Nuclear Deals to Build Long-Term Influence in Africa",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZFN0eVdVeG02dzJEOENBYU5aX1pSdGdqbWdpXzVEYzNuNWRacGlDZ24yWUpuRTZSNGVOX3owX0FfUWVnOVZQNlk1dkxFTGRKMjB2UkhHR292OVlacFdqYUpzR1AzdGZYZURMVnJhaktkOVp1VE1zY0VUekl5RHlMWlR5RFB6bGtaZ2lpQk4tZDVHUi1rRmxIdUpTQWlONE1CQy1jaW5ubU9IZw?oc=5",
-        "domain": "united24media.com",
-        "publisher": "UNITED24 Media",
-        "publisher_url": "https://united24media.com",
+        "title": "Nuclear power is still not safe",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnTU9tT05SVWlhc3JDeng3NFlDdWlKOS1IOE5PV185OXlNOV81RWdUZUg4bU1GNERQWGZfUC13cTg0UnU3Zk93ejg5NXB4WXdPLWFhRkFIVDkzTFNSc3ZEbzd0ZkZ1VjU2c0dkRkV5dVpLNHVtWHhF?oc=5",
+        "domain": "www.bostonglobe.com",
+        "publisher": "The Boston Globe",
+        "publisher_url": "https://www.bostonglobe.com",
         "language": "",
-        "seendate": "20261127T220217Z",
+        "seendate": "20261128T040000Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Flag-raising ceremony aboard nuclear-powered submarine Perm",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85eXJSb2FnVS1JQ04xck90eThRSzBUSEQyakZvQlAxY1JCQldOMmdKbGllYy0yRGloZnJHNU1xV0Z6ZTlyVFh6SEVQSWlHSmZ4MFI3dFhZcjktNEEx?oc=5",
-        "domain": "en.kremlin.ru",
-        "publisher": "Президент России",
-        "publisher_url": "http://en.kremlin.ru",
-        "language": "",
-        "seendate": "20261127T192239Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Honored to Review “Under the Nuclear Shadow: China’s Information-Age Weapons in International Security”—in China Quarterly! | Andrew S. Erickson",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQajBkS2tlUWtXVWpFNHdtMUlGSWRvZDZtWDFqenlKWUNFTVpHYlc3dmk1UFhET09LdHFQRFpLSThlTEdoNU1acEpvSVNlRDBINWdOc0M2YTNMM2lTVjh4QzRDWHE5Y0sxU2g2WlBSVG15cENGakhPXy1RWmZMeWJ4SmNfak91SXYxOUo0U1VUd21CVGQ1RnRvdzl4ZXdrdDg3VkFQbzFBU1NISmhjUmd1R21XSzhEbWtlS3RiRDNFektXcl9vc09VUFEtOUptTnpVOHA0RHhOTzdKeUxpR01tX1BQSlhEMEVqakFrUEotcw?oc=5",
-        "domain": "www.andrewerickson.com",
-        "publisher": "Andrew S. Erickson",
-        "publisher_url": "https://www.andrewerickson.com",
-        "language": "",
-        "seendate": "20261128T000934Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Italy Taking Steps to Revive Use of Nuclear Power",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ1RHODVxRG5RRU1OOElNTWxCbFBLcWdNdmZkU3Q0MWlzUjlWOVMxRWMwdmJkRU5YVEh1VFBjTlh2RmV5WGRwVUdiRkhlVlc1NU96dUxtbUJsd0hfTnIzMW5SUHlxR3VZbHBESnBUNmJjY0laZnlFRURidTVoREtvcg?oc=5",
-        "domain": "www.powermag.com",
-        "publisher": "POWER Magazine",
-        "publisher_url": "https://www.powermag.com",
-        "language": "",
-        "seendate": "20261127T141643Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "'Normal staffing issue' — IAEA chief dismisses criticism over appointment of sanctioned Russian as deputy",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcnl3bXhWcVVJSHVhci11MHZWd3JzdXZPc19aZEZyWF82NEtCX2pVQUZuRDhDZjlPVlFLSV82OEFqMF9WZEdycTdDNW9GRUNQdnR3cFBYU2hMeUpvbWtiS0FidjJXQUs4UVhkNXVMcXZ6V2pUNlNjUzRTRTBUR3J5ZXRveHlieTlYRGd6Z0t5RW5rYWVtbm0weXVDbEZBQVQ3RUlYbXVMc0Nhc083Q3VWX1dYNHlmOHA4eEVmRlUtcjVvSHV1T1d1WA?oc=5",
-        "domain": "kyivindependent.com",
-        "publisher": "The Kyiv Independent",
-        "publisher_url": "https://kyivindependent.com",
-        "language": "",
-        "seendate": "20261128T021226Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "A new nuclear space race: U.S., China and Russia compete to power future moon bases",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZkRyeUlybktLNGkxZm9aMDdQb3FJRzZxUUNxeGluNUNTcTc1WFVRbjRjM3JOTVVzT2RGaGo2Nm54N3BMMWU0T2ZCRmtsUDYweHhfOGYzVHdaMHdUVW5rcEtoelhRVktLZjFZekxRMFM3Tkx1T1VKWVVwOGIxYm1ibGNpREdZRHRLdVEzWFM4djhMY01CM2FQUU1yMlVLUlZ4SWIzd0M5M1Y2RmdhZFl3cm5haldnT3djUEVRWW9YNVVEbHBZeFp2VDNlX0VGLWlSb21vZkVtNA?oc=5",
-        "domain": "foxbaltimore.com",
-        "publisher": "WBFF",
-        "publisher_url": "https://foxbaltimore.com",
-        "language": "",
-        "seendate": "20261128T030337Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Trump named the Iranian nuclear facility that the United States will strike if hostilities resume",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVo1aUdUaVFDN0JKUUxDSWZ4WEpVVUhaRkFyTlZDOE8xSzZiS2I4WVV1QWlhMERNSFNQZUNndVVCUVNjZlJZdTNrMC1udmhHUnA5U1FaYzI1VHhaZ1JlMlBHcEptRlhtNEFqZGVXY0tiYnBuWVNjZjZtZWFxQkZHamFTa0ItVnVxeXRRb2ROTVQyX0w0VTlOdm5ueldXa25yazFlcWNhc2dtWjJUUzlDTzNYdXc5dG9wc3dqV9IBuwFBVV95cUxON1djWXU0YzdNN1kxaUJyOGdmNjNSTk1RVVVCMURncngwQjNPd3BMT2w2d1ppMEl2YjZzNlhtbi0zRHB5bnR2eWFIZ2VTTWlRMGlNb3ZPa05fSkxnT0o2b2IzYVJBSzc0TEpVbWw2VlBaNFp3bTlHcDhUaU9hSENfek9BRUVGdFgzSmJEcnQ5d1Rsdjdfb1FsVndrdWZyT1JEa090cXFUVWE3LUFhbE5LTkx0czR5WWgwc2dj?oc=5",
-        "domain": "unn.ua",
-        "publisher": "Українські Національні Новини (УНН)",
-        "publisher_url": "https://unn.ua",
-        "language": "",
-        "seendate": "20261128T045005Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Construction milestones reached at fourth Zhangzhou unit",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONC0wUjA5NWFmMmlMZ3FkTzZhVGFhQnpMcE1oSDVfZGZRMFV3V25zUmJfUGgtRTU5Z0FCNlBpNWZpMkpXdVNTQktmR3Y5YnpzN1E0VnJ4NFdxU2xONk9oWEk2RVZqcjdvRkVwUE04ak5GTTNzR2otNlc3aXZ2MmRycE81cWlYOTdtOGZNSW84NDRST3ZWZDVqeHNfNEg?oc=5",
+        "title": "IAEA seeks fresh local ceasefire for Zaporizhzhia power line repairs",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMm0zODB5WE9aekJoNFp1NTJrczBaazhKamdtejBaWjhiX2IwWll6UGo3U1lMa0lINlFUWFcwbXdlazJFcVZJeTJ5cEl3Y1RqS2lVOHFpQzgxMWZqdDR3Z240di12dHJZdnl1VEZwVWtxNzlTMGhrYldLMU9kRlh3RHkxYWNsaExlLXVXLVdTRUNPYV9Mc0duUGlOY1RRckY5SHZ6b0xyc1BtYi1z?oc=5",
         "domain": "world-nuclear-news.org",
         "publisher": "World Nuclear News",
         "publisher_url": "https://world-nuclear-news.org",
         "language": "",
-        "seendate": "20261127T214123Z",
+        "seendate": "20261127T154140Z",
         "source": "GoogleNews"
       },
       {
-        "title": "How Nuclear Bomb Testing Led to the Discovery of a 100-Year-Old Fish",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaU5VcGt1WUd5b2xCZnN5MUJERXVjMW43NWh1dUVRZXlQck9hbFh3bFZUQ1A0b3JNcVRLc1pJcWZHUzR4cFB5UFNwRjQxOWcyV2ZHWHA5RnBSVXl0OTRvZDVTUFNkallvaHBQVlFncW5QU0ppRExJblRrcmJ1Mk9Nem1tRWhWSzlBNlljN3dmdC04dDNlbEVFS0pn?oc=5",
-        "domain": "nautil.us",
-        "publisher": "Nautilus | Science Connected",
-        "publisher_url": "https://nautil.us",
+        "title": "Upcoming first Review Conference will strengthen the UN Treaty on the Prohibition of Nuclear Weapons",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWZnNVR6NU9VXzRZaGRoYS1uaXlHVmdTd21jZ21leWhEbWthODczbHloeXhFZDVnTWU4X3hZenpiX2lLaVREQ0M5c2tfUHJyOVhnalB6M3A4QjhYZkxnZHcwZWJPUDRINkZORmROX0NxQlJnX0pmVFlSWGFta25RaVVoTGEta3hUSS1NM0VBaVVZek9mTzM0b2VYbFNKUzJpU1UwUUVUZ2U5Sm1TTkh2dExZT3RXdC1vaE9oek9ZTQ?oc=5",
+        "domain": "www.icanw.org",
+        "publisher": "International Campaign to Abolish Nuclear Weapons",
+        "publisher_url": "https://www.icanw.org",
         "language": "",
-        "seendate": "20261127T130119Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Trinity: Jed Mercurio’s nuclear thriller is a phallus-slapping Freudian nightmare. You’ll be hooked!",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeTdIXzNOR1NNLU5hVjRLcHNETUpmZGt4czJJUW1Ka19lVHhWQklfRlNud255cVZuSGxxdGgtT3FLam92cUtDMVdYRUZET3NneGpnR1hNQWhxSk4zejJXcmZjaU1GOUIxZi1ETjQ5SHBlTG1NX0Q1eFVTSEJHUjNuOWRSMTNfRjEteEd2aldvVUpzcUhjbjJmNDJLUzNWUlM2eEE4T0ZYeDR5N01EQ2hJVThfZkNyTW1mZk8tcGJUaUVQNnFMbXEwTkk0UzhaRl9Xb0c0X2lrOUlJRVVITzdxTjF3?oc=5",
-        "domain": "www.theguardian.com",
-        "publisher": "The Guardian",
-        "publisher_url": "https://www.theguardian.com",
-        "language": "",
-        "seendate": "20261128T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Reports: Russia may launch nuclear weapon into orbit as soon as next month",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3JPbWdfSDRPQ044NDI5b194aXhyOXVYN21yRW5vc3VtQWNvOWE1UWhrdkh4LS1kMU1QZUVCbXNCRTJSM29uSG82NWJQTzJLZHNjdEZYdjkyNUpwbjN6bHBDNWU0YTQyaWJDb19lQWo3N2xzNE5OZGZqTzdEcEFINUVVRUcxOGVoS1pnTVRBQU41TWVuT0hGdDBMWTEyak5qbjFSQUk3TjZIbXlXYkE?oc=5",
-        "domain": "arstechnica.com",
-        "publisher": "Ars Technica",
-        "publisher_url": "https://arstechnica.com",
-        "language": "",
-        "seendate": "20261123T192830Z",
+        "seendate": "20261127T222336Z",
         "source": "GoogleNews"
       },
       {
@@ -519,56 +389,156 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Nuclear Bomb Fallout Reveals What May Be the Oldest Male Orca Ever Recorded",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQnQ0cW80RXJwRmQxOFJQSDRSeHBqQm5vbUk4V1Zjc3NFRl9sMUFtbVUtQUxtTmgyck14S29QdDlPXzNucWljaS1ESUhZWVlCUU5zNFNZWDVUcm9KX0pKNUV5bXhhNEFoWHJqcGRSQkczZ2pWN0kzYW5xbkhuaEVLWW5zRkVjeDF1S0dhTFRVb3l0YTNhTTNwRkV0VGFqM1dkVzRtZDV5UF9kdHN6T1B4TUJ3QXJtLWR4eHRLTmZrQ1lNQlVjb3c?oc=5",
-        "domain": "www.zmescience.com",
-        "publisher": "ZME Science",
-        "publisher_url": "https://www.zmescience.com",
+        "title": "Nuclear energy referendum passes with 7 million ‘yes’ votes",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzMjBQdndHdGpWNC1TNy1McFNGZXN6U096MEY4amk0TlhMVkpTY0lyazBibjh6NGUtY1Zfcm9sVk5iWS1xSTFhZmZmVEpsaEhUX0FhWUFpRHBabkpxSXZfV0luMmR2TXh6MU1YdXpEdlE5T1NhZnVFeQ?oc=5",
+        "domain": "www.taipeitimes.com",
+        "publisher": "Taipei Times",
+        "publisher_url": "https://www.taipeitimes.com",
         "language": "",
-        "seendate": "20261127T175349Z",
+        "seendate": "20261128T160000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Tianwan moves step closer to becoming world's biggest nuclear power plant",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPanFHZThjX1VXdGpsMUgyNWs1X3JPZjZmMXBua0ZzTmUtenFjOVh2NXVXY0dKRkdTWDFqZl9jd0ZHMU81b0dVdVBkVUh0VzROdHRqZDhiSER3cUk5VFBCem1YVng3eU5HWUZidld5amZ3aUIzaDNvZGVYbVVvTnFVME8wb3g1b1RjdkgzU2dEYXdIVXFOZ19uODVILWJwN3dPaE11UHlVUmdjYWNIaWdfUzlYWFA?oc=5",
+        "domain": "www.world-nuclear-news.org",
+        "publisher": "World Nuclear News",
+        "publisher_url": "https://www.world-nuclear-news.org",
+        "language": "",
+        "seendate": "20261126T165716Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Governor Hochul Announces Completion of Comprehensive Advanced Nuclear Master Plan",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTRkYVd0UWNkTkpHSzZ6RWpjNGx3blVCMUhGYlF2S18yQWQ0cG41ZFdVbUlqWDM4YklaazQwQmM1OFNiY3dla2daTW80NnVzV09pc0Z6cTRvcDZFWTU2MU1aOUR5dWxUX0JvNlp3TGJZMHFXaGtDQ2RPNEh0cWY3dzExaS1MWkdPU2c3RTJ4TE4tZEMtVEJhRGFEYXRRVUNmUnpqVkxURW9TRnJIQ21xZFlB?oc=5",
+        "domain": "www.governor.ny.gov",
+        "publisher": "Governor Kathy Hochul (.gov)",
+        "publisher_url": "https://www.governor.ny.gov",
+        "language": "",
+        "seendate": "20261118T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iran cries wolf over nuclear treaty withdrawal",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSU3hPSV9VTllBQzNKbS1LYnFGczRUd3A5cjRhb1BsZEJDeUNFSVBvV0RfU1k1Y0RMMEJERFd2TkhJREhvVDdPUDVaZkc5cjRpSFE?oc=5",
+        "domain": "www.iranintl.com",
+        "publisher": "Iran International",
+        "publisher_url": "https://www.iranintl.com",
+        "language": "",
+        "seendate": "20261128T035720Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Meeting on developing multipurpose nuclear-powered submarine grouping",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRQ1FnbE1pOHJobXIxTnlhQXg3ZzdQRy1iQzVXNjdQaWU2TU5ySmx3cGlybGNENFlTbHgwOE4zbjBzQzBFeV9qOHZXLU1KZmU5cnN2ckx3cm1KQk9MNEN0VzF1SWFRUQ?oc=5",
+        "domain": "en.kremlin.ru",
+        "publisher": "Президент России",
+        "publisher_url": "http://en.kremlin.ru",
+        "language": "",
+        "seendate": "20261128T102001Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The History of Nuclear Power in Space",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xdXdsX2xfOGVGUmlqX2pxQTY1ckp2R3lDdVA0Rmo5dFI1VWtrVmpEb0NOb2VmaUdiUzFRZ3ZsWGx2TjkwZ2hrN0s0WlI4Tmw3cHN1UERTT0YyOVFKN0h1X01OR0R1ZXMzR0ZSZmtVMA?oc=5",
+        "domain": "www.energy.gov",
+        "publisher": "Department of Energy (.gov)",
+        "publisher_url": "https://www.energy.gov",
+        "language": "",
+        "seendate": "20261118T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The world must choose between nuclear abolition and nuclear catastrophe",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXdic2ZRSXh0TEtfSGExRmJoQmgyNmg0SWU3TGc4WUdsS1lrQ1VEVFI2cWh2eHh0R19wc3RlcnplTkpTSjZXLXI5MTlmRU9VVjFYTjZ4RS1UUElFclhscnNHM2E5Vk1Sc2x4eExuQV9mWDN4VGEwa0R4TFczUHNmeXBPVnFnUW9vdDA4bHhzUXA0S1BXeG5xUmszOFRSSkpfNUlpanBobzljOU9zWE4wdDNhYWJRd3dZ0gG-AUFVX3lxTFBCUzdTZjAzdEtRc01DSmtJaWRoUHVuSVJSMkxTaGRscW5fVEh1UDROTUlUTWdEQnN2ZVRjdDJCTm1PMXcwRmtTcXJqTVhGM2JZeWN3NnI5UTdfckJERXJtMy12SFNHYThjbkVxby1TRXJDcUpQOE4zTGRJSHVwdTkxaElwUGYwWXFIcERRLWhQaWo3cGFfVEdkamJTekQxczZIMGhQVkJZVFZqMDNZdFBWR2RqZzZWUnB6cW8yaWc?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
+        "language": "",
+        "seendate": "20261126T065616Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Nuclear POLD1 Depletion and Trapped ATM Kinase Impair Progeria Repair",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUlVfOG1HZ1hEYktyQmlhaVpXaExwdDZobHBkT3paTkdsZ3lJMHhzS0pkU3gtUlBaeVEwTmFmc2Q5bjFmZmVxUGZIM1VBVU9WU3JpdEhHWHRTdzNGaG5rSUw5T0Z5WHNEdk4tU3czUVFodDFrQmhIaUF0ZXhaaGFJS3RHNVNyZ2pFSjdsQ05NTThrZkZSdGJvaFhB?oc=5",
+        "domain": "bioengineer.org",
+        "publisher": "Bioengineer.org",
+        "publisher_url": "https://bioengineer.org",
+        "language": "",
+        "seendate": "20261128T165833Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Egypt prepares national grid for Dabaa nuclear power as Essmat reviews supply security",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjZiZy1jWFJxR1Q1emNNWnlkdWR0X21FREJORndjQlVkNUw3Y00zMi1ib3pEMzZOZ1JmUE5QRHdxejB3VlRVaktIN19BbkFLVzVlMkExcC1qWTBtTXdnZEF1MWJzUW1XdG9jN2JNUjV1dmlzNC1BbW5qcEFFeGQ0N3Q3RlBaRUJYemNDWTlQQVJoVlBhMUsyLXNsR0FYME5ZOTdubU04YklPX0NPMTJSQ2Q3V2VGdzU3d08xdExGNFVraHc?oc=5",
+        "domain": "dailynewsegypt.com",
+        "publisher": "Dailynewsegypt",
+        "publisher_url": "https://dailynewsegypt.com",
+        "language": "",
+        "seendate": "20261128T184536Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "'Nuclear Reactions' revisits WIPP’s long, contentious history",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNODhianl4eUVhM0RFNUdaOHlnbUdJYTBnbTVtNDlDb0FIaFFGcXFSVjFRX1R4YmkzNW1Cbk5GSEZDbnVBeWhlTHRldkU2VXBHSTY2MHlOMlNqV2hvUTAzZWFxNGNZekFpUjNqUTRKNzNYTWxrd3JueElBd2tiSVBCNlU0VWZXa0JYQnJCbTVZQlZkajc5QXJVZVAwVVBwZm1UaXowQkJoVQ?oc=5",
+        "domain": "www.abqjournal.com",
+        "publisher": "Albuquerque Journal",
+        "publisher_url": "https://www.abqjournal.com",
+        "language": "",
+        "seendate": "20261128T174013Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "One Year After Executive Orders, U.S. Nuclear Energy Renaissance Is in Full Swing",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRy1tYVk5SkpESWYySlFVbWpCMDd0djMxeHNLTUJDSGZDekxSNnpxdFJwWE5pQzcwdERZaER6cXRPeEpFZEhVWDhmZTQ5S29vOUxqOVZ0Vm1malRva3RkUjZKeXlITzF5bThDU2hKOTVnZUZpNU1NN2VWOW8wSVFPNTJjOVNkZF81MjBXckxuQXNHb2hiR1RjRmYzb01DVEhMU3ZKTDNQMC14Vlk?oc=5",
+        "domain": "www.energy.gov",
+        "publisher": "Department of Energy (.gov)",
+        "publisher_url": "https://www.energy.gov",
+        "language": "",
+        "seendate": "20261118T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Reports: Russia may launch nuclear weapon into orbit as soon as next month",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3JPbWdfSDRPQ044NDI5b194aXhyOXVYN21yRW5vc3VtQWNvOWE1UWhrdkh4LS1kMU1QZUVCbXNCRTJSM29uSG82NWJQTzJLZHNjdEZYdjkyNUpwbjN6bHBDNWU0YTQyaWJDb19lQWo3N2xzNE5OZGZqTzdEcEFINUVVRUcxOGVoS1pnTVRBQU41TWVuT0hGdDBMWTEyak5qbjFSQUk3TjZIbXlXYkE?oc=5",
+        "domain": "arstechnica.com",
+        "publisher": "Ars Technica",
+        "publisher_url": "https://arstechnica.com",
+        "language": "",
+        "seendate": "20261123T192830Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Taiwan returns to nuclear power but remains dependent on imported gas",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUnp5YkZpSThJUm1ubU5tTzgwWW12TkIteWdzZkNkUTdGUnNmS19jMkJhdkdBMXBoNU4yVzB6QkZoWVFsUmNHRG1fNVUzVmNvWFlwLWZRdW40dGt5UGdiczhocHJFM0ItanAzcWNRUnZfcFpXbkJBRG5vbE5IcFhQRFMxSWpXQkMteU83ZnptTW05SFdtdS1TYVZTbk52QkU?oc=5",
+        "domain": "tomorrowsaffairs.com",
+        "publisher": "Tomorrow's Affairs",
+        "publisher_url": "https://tomorrowsaffairs.com",
+        "language": "",
+        "seendate": "20261128T181843Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US firm secures $20 million to advance deep-borehole nuclear waste disposal",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTHR6SzR3VE50c3ZRd1pwdF9ZRlNBTGpFcWhjQ1FISDRNUnNmZFBBY0hNZXN1TmQ1aXBCSmxhREE3cXg0dTlvQjlPSUNKT1ZQd05fUGQ2TDBNTERMbkkxVUw4UjRjS3NzRm83ZXROLWJxbV81N2lDMVhteW8xM0hYbXJIU1RJV1JVOXBMaXNNMkpjdw?oc=5",
+        "domain": "interestingengineering.com",
+        "publisher": "Interesting Engineering",
+        "publisher_url": "https://interestingengineering.com",
+        "language": "",
+        "seendate": "20261128T151300Z",
         "source": "GoogleNews"
       }
     ]
   },
   "events": [
     {
-      "title": "North Korea is expanding its original uranium enrichment facility, UN nuclear watchdog says",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0pQb29VWlZzMkpNU1VsWVZLRFpCa21XNnRtUVUxNUVBVS1vT0NNd0tjZzFCX011RWlWNGgxRlJoUHBmR1Z1c29tT0hrdmEwNXBRYTJZTmFIeFJNbUhVWkpRQldodUFzUDA1TE9MVFM5MEJ4RUtWTGtYOXpwajNqTUtaVDVrR3JTNWx6VlNjNW16ZHRLWnVB?oc=5",
-      "domain": "apnews.com",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
+      "title": "Donalds pursues Florida nuclear power revival despite industry headwinds",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkk2OG5NT0lEXy1nTjBVVGZMbExid2NhSzBRV1hDa2c0cHBleUZtZDh0WWM3SHVDVHlSbjJ1TjB2QmFMb1labnVFNWNaN2hXWDE1WEVNWXpxUFBlWFZzR09mckVkRDN5WmVxNWRHTDVQbVRTOV9RS2FIYlZ3X2pUZFpCT05TS2M?oc=5",
+      "domain": "www.politico.com",
+      "publisher": "Politico",
+      "publisher_url": "https://www.politico.com",
       "language": "",
-      "seendate": "20261118T080000Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "IAEA expresses concern over Iranian underground uranium-enrichment plant",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTmNnWldjYVNZTG10SDdQaU5tdndhdXRIeUpOZUM0b3hFa3Y3djBtVHJpRndGZWJRa214TnFwLWp4MThHT2o5R0R4NHZBRDBENmVWV2ljZE1PdmZPcHhmMGhiXzMzVTR6TVJ1LTRETzNyX1NfbnRhUWs3QnR5M3pOTjdRS3VBQjdYckJINmJTMDVLam9kdWthRmpuOFpvQURVZzN6RlRjdDQ2WUJwN1FDbXJiUWQ4ZWZUWFJtdVNWMXVYVVRG?oc=5",
-      "domain": "www.thenationalnews.com",
-      "publisher": "The National",
-      "publisher_url": "https://www.thenationalnews.com",
-      "language": "",
-      "seendate": "20261113T080000Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "IAEA raises alarm over Iran's nuclear program as tanker hits mine in Strait of Hormuz",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxSlQzUVdMdEFCRGtOaUtGUWpOX2I2N3RScExYdXF3dVcteUZTN1dnemd1UDA1dThCWE5Ib1RfQ2JQRU9kVVhkWnZBbWFKclRvUDU4QTd3?oc=5",
-      "domain": "www.ynetnews.com",
-      "publisher": "Ynetnews",
-      "publisher_url": "https://www.ynetnews.com",
-      "language": "",
-      "seendate": "20261113T080000Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "IAEA says North Korea is expanding uranium-enrichment plant at Yongbyon",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0Q4Sk1xb2tRUUdUMHdVNm91OGZEeDMwTkV5dlFfTTI3QXB4RUFuUERvSmpIQXAxRVpiVENsUGt4eWE3My1EU3Jxa0hOY1pwVDlSVHJFVDFJZ0N5WEFZbnZfeDg3WUwzSUVnUkdoSE02SUZ2N2t0R3I2emNZampxMlJiaDFsZkpGc2FqcE1Tcll6TzFVZlVwRkpfNnM4Z2VuX1NESTBBSVpCSGVUT1pMbnN6YjViYzA?oc=5",
-      "domain": "www.reuters.com",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "language": "",
-      "seendate": "20261118T133852Z",
+      "seendate": "20261128T120000Z",
       "source": "GoogleNews"
     },
     {
@@ -582,16 +552,6 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Russian Atomic ASATs Could Spark Nuclear War, Blast Golden Dome Shield",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMVNmQzgyQWZ0THg2ejRnREhHNlBlRTFjVVpUWHFndG42eGlEVGNkeXl3MjFFVFk3V0MzRmV2bnlvRmZCMG95ODVmRHlsRk5oM0lqZEJ2dnJkWWZUZFZrVzNQUVR3eGNRLURURXg2THp5ZkR6aXlVM2RMZFNNX2xJV1hoaG9LekhDQW42N3NHTnlfRHNZZE9ickJybnJJNFdPQUlPSUJHTUFmMnFvWHZtM1h1VFc2QlBWVXFtQ3cwVGRsNDNBQlE?oc=5",
-      "domain": "www.forbes.com",
-      "publisher": "Forbes",
-      "publisher_url": "https://www.forbes.com",
-      "language": "",
-      "seendate": "20261127T225938Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUFTckJMcmM4c0l3Nm5hdjFjelhwNUdFM2p3a1pSVlFsR3ZhdWEzdlZnSi1scnFSd0YtWkxabXNBQzNqMjByT3psOVB6dEczWjkwenBpa0NxWndYX2tQWXJNWUp2SF9WT1pmUXR2dEl5cUJQYk5hRm5pRERCR0djcWttYWpRbGc?oc=5",
       "domain": "www.npr.org",
@@ -602,13 +562,23 @@
       "source": "GoogleNews"
     },
     {
-      "title": "First IAEA Fact-Finding Mission to Cabo Verde Maps Next Steps",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDBxNXRveVJWMGo1cURuVXk0M1VsaXlGM2J5QkRfUW9Td2JiSEhVNmFhdWtORFRCZDhnWXloYkNTMmlMWEZZYnNxYTZvVXBULVo1SWMwNzQ5LTVJOXllbGhTTEczUnBEOTVSWmFuNVVmVnoyRjFWazJQMEpDNFpWdTVjbXR6MVRwa3Ric1h5c0NsWVpRSjVZenB2UE5tNjA?oc=5",
+      "title": "Russian Atomic ASATs Could Spark Nuclear War, Blast Golden Dome Shield",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMVNmQzgyQWZ0THg2ejRnREhHNlBlRTFjVVpUWHFndG42eGlEVGNkeXl3MjFFVFk3V0MzRmV2bnlvRmZCMG95ODVmRHlsRk5oM0lqZEJ2dnJkWWZUZFZrVzNQUVR3eGNRLURURXg2THp5ZkR6aXlVM2RMZFNNX2xJV1hoaG9LekhDQW42N3NHTnlfRHNZZE9ickJybnJJNFdPQUlPSUJHTUFmMnFvWHZtM1h1VFc2QlBWVXFtQ3cwVGRsNDNBQlE?oc=5",
+      "domain": "www.forbes.com",
+      "publisher": "Forbes",
+      "publisher_url": "https://www.forbes.com",
+      "language": "",
+      "seendate": "20261127T225938Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Update 377 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWx4WTZkVld2UnBHQ3FPVlFaSjJiTzVqRXM0RjJkOWxnYlM3dU9ucTFuQm5pa3FhaFRvM1hYSTNTSi10aU8tZXk0c0JBNHQ2TTFtQ2RubF9QZzczOGpTdDBWOWhxOFJSSkVwb0Z4VHcwR0hDbVA2M25sVTNqYmxsZkpqS2xhVlNHQUpxamRVeXNVQXVnQnJDaXNzZ0FDNmdkVnFzbE5COUVyOXVtZnV3Rw?oc=5",
       "domain": "www.iaea.org",
       "publisher": "International Atomic Energy Agency",
-      "publisher_url": "https://www.iaea.org",
+      "publisher_url": "http://www.iaea.org",
       "language": "",
-      "seendate": "20261127T145525Z",
+      "seendate": "20261126T160000Z",
       "source": "GoogleNews"
     },
     {
@@ -619,16 +589,6 @@
       "publisher_url": "https://www.nasa.gov",
       "language": "",
       "seendate": "20261123T172350Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "World Nuclear Outlook Report 2026 Full Document",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSkZnY25hSTdUNmswTm1ybVZsMS1wMHctTjg3dVJmWXc1VVZlVGNIWlktVjRwMUVhYnZoVHBNTmNMbkpmQ0pzeFNyNXpBa2dkTUpvWTVrS0RaMndJWTlxcEV3RTVSaC1fQVNkamFxVjRoRGpUcGNrVW5xRHNJcUhMbnhCSHZsa2JxRGlOWFR1RWVYUW9rU3ZTXzdYVWhvb0RxTl80TlZJOUh5cmJYc0VXdW5mQ3ZHdUxYRGNRZW9sS19wNjRqa1p4dVFPNA?oc=5",
-      "domain": "world-nuclear.org",
-      "publisher": "World Nuclear Association",
-      "publisher_url": "https://world-nuclear.org",
-      "language": "",
-      "seendate": "20261123T080000Z",
       "source": "GoogleNews"
     },
     {
@@ -652,23 +612,33 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Upcoming first Review Conference will strengthen the UN Treaty on the Prohibition of Nuclear Weapons",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWZnNVR6NU9VXzRZaGRoYS1uaXlHVmdTd21jZ21leWhEbWthODczbHloeXhFZDVnTWU4X3hZenpiX2lLaVREQ0M5c2tfUHJyOVhnalB6M3A4QjhYZkxnZHcwZWJPUDRINkZORmROX0NxQlJnX0pmVFlSWGFta25RaVVoTGEta3hUSS1NM0VBaVVZek9mTzM0b2VYbFNKUzJpU1UwUUVUZ2U5Sm1TTkh2dExZT3RXdC1vaE9oek9ZTQ?oc=5",
-      "domain": "www.icanw.org",
-      "publisher": "International Campaign to Abolish Nuclear Weapons",
-      "publisher_url": "https://www.icanw.org",
+      "title": "World Nuclear Outlook Report 2026 Full Document",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSkZnY25hSTdUNmswTm1ybVZsMS1wMHctTjg3dVJmWXc1VVZlVGNIWlktVjRwMUVhYnZoVHBNTmNMbkpmQ0pzeFNyNXpBa2dkTUpvWTVrS0RaMndJWTlxcEV3RTVSaC1fQVNkamFxVjRoRGpUcGNrVW5xRHNJcUhMbnhCSHZsa2JxRGlOWFR1RWVYUW9rU3ZTXzdYVWhvb0RxTl80TlZJOUh5cmJYc0VXdW5mQ3ZHdUxYRGNRZW9sS19wNjRqa1p4dVFPNA?oc=5",
+      "domain": "world-nuclear.org",
+      "publisher": "World Nuclear Association",
+      "publisher_url": "https://world-nuclear.org",
       "language": "",
-      "seendate": "20261127T222336Z",
+      "seendate": "20261123T080000Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Russia puts 13,800-ton nuclear submarine with hypersonic Zircon missiles into service",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ1M0V1hoYVh3ci10NUl5eklQQUduZE1SNFktRUY5YXNXVW9EejdPWHM3bWNpZ3VfRmU3dWptcWgtV29BMFFxcEpFYUlXYmFaZUdjX2hVdUF6OVI4MWdIaEl1cGMwUENpbVVQRU1Od3BkOUpSb21fUnNidVVxU0VmVEZycUVNaEt4clVRTjRzc3ZZT0UycnVVVjZXS1BHZ0FXLUE?oc=5",
-      "domain": "interestingengineering.com",
-      "publisher": "Interesting Engineering",
-      "publisher_url": "https://interestingengineering.com",
+      "title": "2026 ELECTIONS Nuclear power referendum passes",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HSDRtRV8yT3ZIYmc1c2ZBX0V6UUV6cktOOU1jTTYyNWFKbFV4SWljYXJ6UVZfTDZDYXFkWm96UHhncThUQXFPNVdRamRJTTZqZlhDWjF1MA?oc=5",
+      "domain": "focustaiwan.tw",
+      "publisher": "Focus Taiwan",
+      "publisher_url": "https://focustaiwan.tw",
       "language": "",
-      "seendate": "20261128T040100Z",
+      "seendate": "20261128T142900Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Taiwan Voters Back Nuclear Revival in Referendum to End Phaseout",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEZMeG4zeE9HMzJHaG4yNnpQYWlwQTJ6VHRmN2RwcnVmRnJkNDczZ0RiZXIyM2tjbTdRakR2aS1MX1ZfLS1PcmJ2UmNDMVFtSDNyNG5ZTFYyXzNtZUdPUHNXWmVybzhyOTJWd1hhTnBNYUlPbll1UnBlQXBQZ0t5NzlWS0pvOEExelRDLVgycHBtNFd3RUhNdktxaTRMUExYSmtSN3JBV0dhc201UjAxejg3OExZUQ?oc=5",
+      "domain": "www.bloomberg.com",
+      "publisher": "Bloomberg.com",
+      "publisher_url": "https://www.bloomberg.com",
+      "language": "",
+      "seendate": "20261128T141323Z",
       "source": "GoogleNews"
     },
     {
@@ -679,6 +649,36 @@
       "publisher_url": "https://www.fpri.org",
       "language": "",
       "seendate": "20261124T201137Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Nuclear New Hampshire: How atomic energy projects can be more attractive in New England",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdmFpdGlBRjFTTTJ4bTFpZXRCeVJvWG9kUkRLc3hrenJhYjh5eGxTOGJ3ZkFOMGhfTk5tTmp0UGd1MnY1V2dDelJTQXVtQjdvbmJTNWlXM2Y3VUxNanlxbmFCM1pwTWhuejF1Tzc2RC1MTjA2Sm92b0hIRXp4cDNfckQyZTFLR2RKcFE?oc=5",
+      "domain": "www.concordmonitor.com",
+      "publisher": "Concord Monitor",
+      "publisher_url": "https://www.concordmonitor.com",
+      "language": "",
+      "seendate": "20261128T130000Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "What would happen if Russia detonated a nuclear weapon in space?",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNFBGcTVEVlc4VEJ6MnI5TTlkaG5BY1N3S0p2cFVMRnVTdmtYMXU2dDdWRWdOUFVvWnBLamZYS1Y5ZHZ0YV9yRlEyOUxwdFI3dWpDSVhtbGFWRTczMWVUQTEyRmtLSFRRazFLQlViQjFkX2c2R2dZVm1hbG85eWhNVTd5NWkxZUFxM01OYWRRbk9DWWJwaHZ5TjJoRTY0MXpMbm5lVnVZdDFmM2tyYWxack9WeWUtaDhfMm94Z0JBNE0?oc=5",
+      "domain": "www.theguardian.com",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "language": "",
+      "seendate": "20261126T190400Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Putin showed ‘restraint’ by not using nuclear weapons, Kushner says",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmxHNG8yMUYwNjBTRjdFV3ROOWdqaWgzWDQwNER5YXVUSW9VYjIwM2lmMld0U045S1NodU53OE9rb085dzVYR2ZPYlZ5TGhScXFUajE3VVpJY2hpcWF3empNMTl2ZnNGbm9YX3FxalJCbHdjaEFXQUdfRkl1NkFkZy1Ca3I0aHdP?oc=5",
+      "domain": "www.cnn.com",
+      "publisher": "CNN",
+      "publisher_url": "https://www.cnn.com",
+      "language": "",
+      "seendate": "20261126T113653Z",
       "source": "GoogleNews"
     }
   ],
