@@ -1,14 +1,12 @@
 {
   "meta": {
     "project": "nuclear-proliferation-watch",
-    "generated": "2026-12-04T08:08:30.191599+00:00",
-    "mode": "partial",
+    "generated": "2026-12-04T21:10:49.666771+00:00",
+    "mode": "live",
     "sources": [
       "news_articles"
     ],
-    "source_notes": [
-      "News fetch failed; showing a retained sample less than 24 hours old."
-    ],
+    "source_notes": [],
     "version": "2.0.0",
     "methodology": {
       "scope": "topical news sample",
@@ -25,11 +23,481 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "32"
+      "value": "37"
     }
   ],
   "live_data": {
     "news_articles": [
+      {
+        "title": "Congress Should Reject Donald Trump’s Nuclear Deal with Saudi Arabia. Here’s Why.",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDNPMWs5LUpFeTB5cWY3TGhEOXdSZV9HZ1NiZThhRS1EZWtCcDNXZUlmbzZnZm05ZlpPMzFCWnJFTVNfNTBwVGM4NlVITXZ4MXJ2Z1N2aVhlUmszcWZtMTZYZ3Q1T3lfZ3JwRWI4U2ExVkVoZ0dUQmRia2Z3VHE5TExxWGRsQ00xWVZOQU5WQm04WXU3c1BwMUdsUzBOUG9rOGQxeThQUUg5LVZrbk9mUmpBQjlOcXdGSFc3dVEyWkxuUQ?oc=5",
+        "domain": "nationalinterest.org",
+        "publisher": "The National Interest",
+        "publisher_url": "https://nationalinterest.org",
+        "language": "",
+        "seendate": "20261203T160221Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "IAEA expresses concern over Iranian underground uranium-enrichment plant",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTmNnWldjYVNZTG10SDdQaU5tdndhdXRIeUpOZUM0b3hFa3Y3djBtVHJpRndGZWJRa214TnFwLWp4MThHT2o5R0R4NHZBRDBENmVWV2ljZE1PdmZPcHhmMGhiXzMzVTR6TVJ1LTRETzNyX1NfbnRhUWs3QnR5M3pOTjdRS3VBQjdYckJINmJTMDVLam9kdWthRmpuOFpvQURVZzN6RlRjdDQ2WUJwN1FDbXJiUWQ4ZWZUWFJtdVNWMXVYVVRG?oc=5",
+        "domain": "www.thenationalnews.com",
+        "publisher": "The National",
+        "publisher_url": "https://www.thenationalnews.com",
+        "language": "",
+        "seendate": "20261113T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "IAEA says North Korea is expanding uranium-enrichment plant at Yongbyon",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0Q4Sk1xb2tRUUdUMHdVNm91OGZEeDMwTkV5dlFfTTI3QXB4RUFuUERvSmpIQXAxRVpiVENsUGt4eWE3My1EU3Jxa0hOY1pwVDlSVHJFVDFJZ0N5WEFZbnZfeDg3WUwzSUVnUkdoSE02SUZ2N2t0R3I2emNZampxMlJiaDFsZkpGc2FqcE1Tcll6TzFVZlVwRkpfNnM4Z2VuX1NESTBBSVpCSGVUT1pMbnN6YjViYzA?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261118T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Explosion at Russian Nuclear-Research Facility Kills Five",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnFuNklsWmprbTRlQ1NEWHAtanU3UE81ZWtKWVNfeHNaZzBfN1MzckJKenQ4eF92WC1HRXhSMFpxZG5KaHVUdjJGYXlJam9HQW9senVlX0FCYzhWRHlkS3kwbnN4MWVjc3hDNkRYamxZVy1EdTdlbHVDekdYT1BfS3hoVDVFMzVsR2tEVkFzQzhVdmduSFRlTmc4V2tBU1pj?oc=5",
+        "domain": "www.wsj.com",
+        "publisher": "WSJ",
+        "publisher_url": "https://www.wsj.com",
+        "language": "",
+        "seendate": "20261204T174300Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261204T145919Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "What to know about the mysterious blast in Russia's secret nuclear city",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUGZkNk5SV19LQmtCSkU3b3dlMTF5SkhFUjVTUHdMSWpHZURJeUx1ckF5MHM2OEMtd29VVTFJem4yUWFQUzh6SXdGTEdTUVQxYVpxQ2pWd1FmOFRqdmNVVGRXbGhHVEhUYnM3emlmcjFPN2xhSm9HZ1JVUjZKdmhMMTNMd0NHTUk?oc=5",
+        "domain": "www.axios.com",
+        "publisher": "Axios",
+        "publisher_url": "https://www.axios.com",
+        "language": "",
+        "seendate": "20261204T171942Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "5 workers killed in fire at Russian nuclear weapons research center",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3dvanJhQzhOYWZfaVpHYlg1d2gzT3FGb1RHajBBTlI2TC1qMUF0NXFSMi1uOXdqUTVOeEVodzVzQTV1WFl2VmlrdmV6M2pWNXZnX2RGa3JEQktydVhoM3ZrUUJsVENpWmJRR25iamxocVlrRE5NdDViZlZCX2lfa2xBZ0RONldFcXRzRnF3eXgxa2o1OGdVQ3c3aEllc0hEQjkwNGZjUkYyRFXSAbABQVVfeXFMTnd2SWNlYW5XZnlxU0VPTG5xV195cGQwU2Y4anFRYndINmNNRTU4azlEVzJwSXRkYXpEWlNCci13UGFNNUpkVjRqMHFpalJCcXFvTFBIR1ZIWUhzRWt0bVB4UVN3U2d3UEpNem84eEsxSHZtSk1senk3bHJtaE80dTJsVk9YcklQUmZhTzZfbU1saDVIQjhmTHJidnVKUkNIVy1aSF83c2FMU3Q3Y0ZDNGM?oc=5",
+        "domain": "abcnews.com",
+        "publisher": "ABC News - Breaking News, Latest News and Videos",
+        "publisher_url": "https://abcnews.com",
+        "language": "",
+        "seendate": "20261204T190620Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Five killed in explosion at Russian nuclear centre, officials say",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbUlROWhhVDBPNHBacmtrWTJ2ZE9wRGd2dmwydkdiUHJmbXd3S1NQWUJDWFNuN25tQnRMVHdtQ0d6dGdaajZTMld4bzBCVll6MWJzWWtPYzBpbHc?oc=5",
+        "domain": "www.bbc.com",
+        "publisher": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "language": "",
+        "seendate": "20261204T154138Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Blast at Russia's main nuclear research center kills 5 employees",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc3d2bTdOdkluS3BacDlvbXcxblo1czZ1NjQzTk5sMkhMNmRreUtpOGpiTkNKdUt6WnBZMlY4ZFp2UGpuR0ZoLXFZb1NxTEYyMG1hTVB2cVBLUTVfUXBxNXp5cnZIMG5tRGdtQ3hwOGhiclNvcGoxVmw3U1FkeDZZRjhpTDBhWllXeVNLblFteG1aM2Y0bld3dXg4VdIBmwFBVV95cUxORkd3RnFQTGJyckpwQ3B6cHdiT1RTOGpCUHlIQTVfdG0wLUM1cjhyU3VyVjhfN3BFc2d1d1ZUMURPUGlwcGJnWms4eUtSV1RsLW40VnNTS01oLXVKU0ZmY0llUjVlZ1VIck5nQ21ZSzVyd19IMFA4dWJMaC14c2RsSnBUUE9OamJZLW44V2xDd0tYLTVDY2ctM056dw?oc=5",
+        "domain": "www.dw.com",
+        "publisher": "DW.com",
+        "publisher_url": "https://www.dw.com",
+        "language": "",
+        "seendate": "20261204T182230Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
+        "language": "",
+        "seendate": "20261204T144528Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlQ4TjFqYm9JTTdSZkJFenBlR0ctWnhBZDlQbklzX0pIbGpJbmNsWHZjYzJPcDJ2dHgzdWZQTTQ3Y2NEeWpKdjE1RVM1elRhRlh1cDFkVWZSR3ZrRmU0Wml4cG5WYTFNZG5nN0V1LUdZZ2p4LWlTT2VKakwxSUVpUXgxeHFraVE2blZ2VG9BNlRrSm8?oc=5",
+        "domain": "www.washingtonpost.com",
+        "publisher": "The Washington Post",
+        "publisher_url": "https://www.washingtonpost.com",
+        "language": "",
+        "seendate": "20261204T205716Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Five workers killed in blast at Russia’s main nuclear research center",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSDVMSDZZdUtCSHp0SDZ5bnBqUi0xV0tqbXlCdXgyZ0NyQzBuUVVJcURPZk5PNzd3b1BXYW1aWDRvWnBKSzFJcmRpYWJUaHJLYThkYWJUUE0zaGVtR01IVkNWNnNCZVdmcVVUZl9BQ0tDQ3drVXE1NzlzeEpUOXJMVkNnVFVibTJuSkJOYUZQczFhMGhvai1pVDVFNWIxVUNjMDcwaGFqOFNaN0NOODdLanNfRXN6Vmc?oc=5",
+        "domain": "www.nbcnews.com",
+        "publisher": "NBC News",
+        "publisher_url": "https://www.nbcnews.com",
+        "language": "",
+        "seendate": "20261204T102902Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Russian officials say fire at nuclear research facility kills 5, media blame accidental gunpowder detonation",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUmFSVlRKQlhqOXVXcFBFRzVPM25CU3pKU1hwa3JITmlTQ3pmcWliTkxFX3dpc2lPWGM5LXpza2UyN0RZa2d0Si1HdC1keDZfamdWYU1pSU1hdmpDMjhkdEprR0haOU9YMGp6U0l1VXBkNXEtcWFWcUFoTFFUNXVVSGxR?oc=5",
+        "domain": "www.cbsnews.com",
+        "publisher": "CBS News",
+        "publisher_url": "https://www.cbsnews.com",
+        "language": "",
+        "seendate": "20261204T112400Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Five killed in incident at secretive Russian nuclear research facility, authorities say",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLUotVjEyaUJ4YXh2b3QwMGU2QUNoemZQQVB4b1pDbkU4NEJfSXRNRzZoaGtXZThadzJrSlh3RGVMMXlSR1hfSkR1S0tHZnZHYjNXZGJVcGxUM2FPSGtSb2xJUkhtYWRNaF9SWHNKQU5rT0ZMeUl0UzJtWld0eUdQTjlhU211SksxVk5Pcks0LV9Cb0g2eWE5a29LOA?oc=5",
+        "domain": "www.cnn.com",
+        "publisher": "CNN",
+        "publisher_url": "https://www.cnn.com",
+        "language": "",
+        "seendate": "20261204T085056Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Five killed in fire at Russian nuclear research centre",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMksyR21zS0FUX3FmZHN3WEVmeDJMb1U4azBXbkdRdVFJVnBIdlVzeXpUOTR5TmNkaXlkUFk0RFA2UGJJUnl2QkMtNkpYeFVQRDI2WFVfeTAxN3dRY20yYzk1MVlYRFR5V29EQ05ESUZjdmdWRWdhZF85dlVyam1Fb1NZX1NpSE9WR0NqNzBhNzBFMFRyMDBON0dn?oc=5",
+        "domain": "www.theguardian.com",
+        "publisher": "The Guardian",
+        "publisher_url": "https://www.theguardian.com",
+        "language": "",
+        "seendate": "20261204T084600Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5",
+        "domain": "apnews.com",
+        "publisher": "AP News",
+        "publisher_url": "https://apnews.com",
+        "language": "",
+        "seendate": "20261204T185500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "5 people dead after gunpowder blast at Russian nuclear center; no radiation leak, say officials",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVjZDdTRFMXZfUURVWWVxS09NZlBUY1RLckVtZ3JWOG1ralNYd1F5YTEtOGtFODRIMHNsNk44SDNZV19RM05JRjRxYTRRZjIxNDdiNEdRc3VFZVVKUl9fU2x3OHRDNC1JMF9xanFwazAtci1OWXdWbmVuVXVZR2x4dlljWmo3VlZIc2ZUMmNaOGlmVF9nRU1Ca0ZJT09qNWFZbmFuYVFSZnA0RFJVaHdEOWFmYWZyVUg3eWZRQl9jd3lKUlZCU093dHcxSjdzWVFab1ZqNjN4OVhqenpETkNnVm9uUHJRZGlIa2lfLXhMYTQ?oc=5",
+        "domain": "www.yahoo.com",
+        "publisher": "Yahoo",
+        "publisher_url": "https://www.yahoo.com",
+        "language": "",
+        "seendate": "20261204T123033Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Five killed in emergency at Russia’s main nuclear research center",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1RSNHNCUTVVQVBFSEN4aWlVMks3UV9KUDhLYTgwcjJsdjJLWEtqd3FNbWxYeTFDZDdCam1UUDBhQklaNFJGY0dPdml0N290bHFwc0QyWElqMDQyQ0o3eGZmbE40c2VjeExEek1DOXdqYzBoNUdUcXNrc3lZc2tRQTVjcWdweU1tbFFDZ01WVEI3SGctZk82dkEzc2NOeEluU1BZOQ?oc=5",
+        "domain": "nypost.com",
+        "publisher": "New York Post",
+        "publisher_url": "https://nypost.com",
+        "language": "",
+        "seendate": "20261204T152858Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "What is Russia's Sarov nuclear arms research centre, where five staff were killed?",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXhWVS1ESkVHam02UkpZaV9wTW9GZUVMODJhcWtFN3JPNEdma21MdnNrbEdyZUlLZDlTcmNRb2tKSHV3ZXF2dVR2TTBTcGR3TncwOE9rMWdNZ1ZncXN0M1ZieXQxMmpxNW9tSHlZT2RadmR5UFF4MXhia0FwV1YyU0JmUnVDblAxc3ZUOVJ0dkdPUExNNnVPb19odnlCcktWbVEzdTlwcHFoYU45S0dzNVBfczRicDVtZ3RfUmlB?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261204T115933Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "What we know about deadly accident at Russian nuclear centre",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85RERoTUEwMkp2aFB3Y3BnbEZhTHVEQVNyb3hsSHdlc3BYRnZlOHJlTEdreUFweFJUVmViaUgxOHhEY3NPaVk5UjRpbGhTN0pUM3hKSkI3TUI?oc=5",
+        "domain": "www.bbc.com",
+        "publisher": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "language": "",
+        "seendate": "20261204T141925Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Incident at Russian nuclear site leaves several dead, authorities say",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU1pCanZsZV9vM1NRUmFrZkJsR1Iteko4SDU0dzMxZUl1aGItWm4zSUZOMEdZTDFtQ2duUnVsV01GaDRCeEVVS3RwZkE3RnBfSmI3Ync5MEcwSUd6ZkxQWGFLSUV5STBuZmVKQVF2TEJPei1pTms3SEpYX1pTUnRHLVhPOXZudDFwMVZpUXhCY2RQQVBLcVdfMDFfN2RYRjNhNW1J0gGjAUFVX3lxTFBKQTJOY29nUkFNR0lGTVQ0OVBYbGYxdTBSRzNWZDg5eFQtUTU5cVRORUc5VXNpNlV3RzAtWklLcVBudmpaVGJTTjh6X0RkMzVtWjVZZnZ5UXd0QTA2OHNwMGZqeEI1OFdTNGllU3BwbXdmREViNGdxMHc2Nzd2OUctWHRwOWphOUxSX0NyWWpYREQxMkFsNmtFb0dnUmEwOURQVkE?oc=5",
+        "domain": "www.dw.com",
+        "publisher": "DW.com",
+        "publisher_url": "https://www.dw.com",
+        "language": "",
+        "seendate": "20261204T090009Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa3R6NDFBOVljclVjLWd0ZTAyZUtLTTNpQ2ItODIxU3NQVnhkYmo5VGhqVFEwU0JYZVIwSE5TMF9iMmZjT25uSTdNaUhwdnZSMFlfRFY0S3EwQ1Y0Z2RaamZacndZN2FMbEJsczVScHc3WG5oSnV3TlNpVFQxZ3lSbk1pa3JhNjNaWUlqbi1WcG84M29ZVnRDVlhEY0xpNmsyUHlLQXgxWjE1OENEMk4ycHJaVdIBuAFBVV95cUxQa0xtN1YxVnJZRGpHNGRVMEN0VFBLSDNWRGlGWHNSQ01JbC1nYk1jekJfTGp3RjBDVXRvUjlicGp4aE51VkpYZmRJcWppYktaUGNhb3VaN29EOXJEZEZtdVRCZXBMZlp0Z2tTdVFxbktRZHY1c0lDRFIyQUlySmZocThtemRLRWFJb2trRkNSNmhpaUF5UW5WMGJXLWd1X2RDWk5LUTV5MHZKZlcyNlpFNlM1R25lXzFR?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
+        "language": "",
+        "seendate": "20261204T191543Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Hungary reassesses Russian-backed Paks nuclear project amid energy shift",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQkxsa2ZDdGpIUzRHUVBGTWM3czkxb3NfbHFCVDdmZ1kyXzBkcnItUVQybkNPaVVzV3ZsS3piUV8yMjB4aFc5VUNfek5IX3BaSDdOZFVieTJLRmpRLXNtWUZwWVdIY1hjdnVOdFJjY0Fpc0dyVi1mSnVsQy1peFBWQUdFaDN2Mlh3ZXg0eVV4aUpwcDBJeHZ3LXJyMlRvYjdWZXU4TDlQMW52VVcwWUFmZDJwR004ZDBUWkZtdkxqWGxydw?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261204T180042Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb0tqYnNWSlM3eDlsWjE2clJyR0lINE9iZVhiY0RaODZHeS1hN19IcG11LVBjenBhOVlQUjZ1b0I3emJOOUQwWDd4cmVvZ1R4NmlPRFlfWWdMMnhQcnZqblplXzdCam1nR3ZjNUJlRlZPQllEeXc1a01DZ2VCNi1adGp6OWttVjhIc3FIdzNienNVM21yUU1wblNURmZHdGpxYlNzRjB6YTJQaUtOV2hnSWlKeVhSNThTbG80OGxlSkt6MEdyX1VfaDFfUFQtSFpIUFN3ejc5WC1JWk0?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261204T033022Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Five killed in incident at secretive Russian nuclear facility",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYTBkYVlmLUFjeHI2NWE2UzE4Z1ZDRmg3WHk2YVhaekt1UTZ2RENVSWlSMUxIdk0wNXVEQjM4UVgwbzl1Q0VYTEgzOFo0QjlTamFyUkM0YnJuTHUyTnBacEJoeDgxN3UxSFR1eHAtTFNsaHBkdUdfYjNRVkU4SUQ1cGZKeTB0Zw?oc=5",
+        "domain": "www.cnn.com",
+        "publisher": "CNN",
+        "publisher_url": "https://www.cnn.com",
+        "language": "",
+        "seendate": "20261204T175002Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "What Is Criticality? (And 7 Other Misunderstood Nuclear Energy Terms)",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLUYwTUlRY1FpYkNCNUJmb2RWbWZUaFFKa1BkZGF4a1lWWlE4ODh5STIzMlVVaE9pcDdfM1JIcy04OHNkX29hU3NPcVhXS2dMMDRocnc0T0N2LWU1eUZaZzZpVjRjTHpzVzBLUTRwMDR1bmtaVVhGVVg4S25ES1JtSVFCbVF6eGpJZWVzOFVPOW1CQ3R4bDVkT3JKRWExRUE?oc=5",
+        "domain": "www.energy.gov",
+        "publisher": "Department of Energy (.gov)",
+        "publisher_url": "https://www.energy.gov",
+        "language": "",
+        "seendate": "20261130T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85QmdDdC1KdnNZcS1KNXVhV0JZemRad2d4RzE5bl9PdWwyUG1ZdWtidVJtUnRBT0JzbFdaaHJFQ3k4bTlGUkxXNFZFY0Jzb1d4Q2RXNzM1MA?oc=5",
+        "domain": "news.un.org",
+        "publisher": "UN News",
+        "publisher_url": "https://news.un.org",
+        "language": "",
+        "seendate": "20261130T185042Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Russia Reports Emergency At Nuclear Research Facility",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVU9JS05vckRaNGVVOUZQVDR1SGUtNndMWE5MWW9HNTlNWVluVkpsYjdaV2dqNWpkb3lLcDJndkJ3R1NHMlBaa0tOckFlWndBZUVjeHVmQVZaYmY5ODl2NS1QNWxISkJiSDRac21nenJuU2VaV1Q0VlVqS0dqUDdJVHhYQmZjMUNKTUdhSG80MnZoZw?oc=5",
+        "domain": "www.newsweek.com",
+        "publisher": "Newsweek",
+        "publisher_url": "https://www.newsweek.com",
+        "language": "",
+        "seendate": "20261204T091800Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "5 Killed In Incident At Russia's Nuclear Research Center In Sarov",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYk5CVXZOOUFILTFpNklqMy1pRGE3a3FZX2FKRHRsOF9SVFlEcUN0aW5MZlQ0Y25TTS1DOUowbzJvUTlVblFDcHhtc05FMUtiZ09NalF1ZzV0a3FJaWR6ZU81cXNLS2RZLWFidVl0N1pKUWhrQ19lV0xiUHZZMGZvQjdmVXJHRkFKVWxsTFgxY3l0MkRn0gGXAUFVX3lxTFBOQm9nUnpEdm90TnJCTFJUMlJTTFJqQWxjdFYtOVgzSUlRSmh6SDNIZkUxRk1feDNxWW9ZWnloSlBQa25aalIzT1BkUHhRZk5LTW1rWUU3dGszQzB2ZXI4VHBzNVpLMjBrLTRsU21BQndlWHJKR2ptajJxSjk2QzUteWJUMWlkMlFMa2UwTXpLSnhVVXJ4Y1E?oc=5",
+        "domain": "www.rferl.org",
+        "publisher": "Radio Free Europe/Radio Liberty",
+        "publisher_url": "https://www.rferl.org",
+        "language": "",
+        "seendate": "20261204T104714Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "BAAJA: Sweeping Federal Permitting Reform Includes Key Changes to Nuclear Licensing, Uranium Enrichment and DOE Transparency",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVHNTcnF3MGsxdnpwMzcxa3dKTW9SUWp4aGh0WHJmZUdQdmNvQjJaTkZtaFdhWDdQT0tyMGxlR2RSSjhEX3A4NW52VmJvR0pwaXlPNXB4RFdhWEdaX0xaTEVPSEM3NXBxUjUtMHpnNEd4MW9ObldXOWFuMFBwMTJ0Ymt3?oc=5",
+        "domain": "www.jdsupra.com",
+        "publisher": "JD Supra",
+        "publisher_url": "https://www.jdsupra.com",
+        "language": "",
+        "seendate": "20261204T163544Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWEg3Z0dxOUx5YTN5UEpnRThUM2wxVl80amt0VWROcnFXdzBCaDlmbjdYSlFsbndhUF8xbDA4T1Y2emUwZ1BpU25sVkcyWHFVUUhqZmljZnRIQVFBdnU4OEw2U3cxTWcwYUpJb0ZJM1VvSkVhbFpVY2ZLNjd6NDc1UlVlUEM?oc=5",
+        "domain": "www.cbc.ca",
+        "publisher": "CBC",
+        "publisher_url": "https://www.cbc.ca",
+        "language": "",
+        "seendate": "20261204T181107Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Incident at Russian nuclear facility leaves five dead",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3RQdF9GekVrdmpyYzQ1QWFNZzFRMDBXVmRmRDlBLU5tZk5la0ltS0VlQ2NCVGcyMl9XU1JZVW9SUG5ZS054ZEszdWIwbm92Y2NLbEQyaXRHM3F6YXl4UUdjbEZDbmlkSkduT3FyWldWRlk1SFFaSTZYbDUwQWg2VzlDcFp4dmhURmtkTllBeGt1cDc5d1NSTEQxN1dQOFRnaVJTc1pB?oc=5",
+        "domain": "www.nbcnews.com",
+        "publisher": "NBC News",
+        "publisher_url": "https://www.nbcnews.com",
+        "language": "",
+        "seendate": "20261204T133855Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Deadly Emergency Hits Russia’s Nuclear Weapons Center—Officials Insist Nuclear Materials Are Safe",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMmZOYURfMDdoSmZaZzV2MzQ2NTgySW0yaGo5M1VyMFVuaUp6ZVhXX2hJQ0ZsV2YtekQ2Q3pLN1pXbmVaOC1QcG5uckFOYlZsNFJxY0x0VlpXMnlQdzdXRVdnWDJKQUIybkJPY01ieW5ZUTQ2V25HRkFUUUl3UmxLZnlVZUlVRGNKMnBGZ3E1VlNjc1Y1YjktNWZOVlh2ejNNdGdzUTN6bWJxellwSmpaQmFvUWRvSEpIWEVnalljSUpYTEFWaTNoLXRkMFJHbXRGNG43NmZQdjdIWm8?oc=5",
+        "domain": "united24media.com",
+        "publisher": "UNITED24 Media",
+        "publisher_url": "https://united24media.com",
+        "language": "",
+        "seendate": "20261204T083058Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NASA Seeks Proposals to Develop the First Nuclear Reactor for the Moon",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZFZnTVN6UlVVU3Z2MjBBWjVFOGVlN09adnV6WE11eHBvN3dRVDZ5eWd5UG42WVlsWHZxcVA0cTdKSndhQjdkVWxNcmp1V2xZR3B4VWFmX3ltQTlGdTVLdW9tQjJYbDRkOTFLaGJBdVY4ckJaNzQydXcwTFNVMmYwZ183bGw?oc=5",
+        "domain": "www.jdsupra.com",
+        "publisher": "JD Supra",
+        "publisher_url": "https://www.jdsupra.com",
+        "language": "",
+        "seendate": "20261204T164038Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Why Did Nano Nuclear Energy Stock Drop on Friday?",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPalRwLTJZZm1tSzREMzlZN0xHTEExMmY2bDdhYlgzX3FvX2pQR0JSYi1ZTFpPM2lxVWRoTFUxdy1ybzVSTTlsZFNJenpkSUtad2ZwWUZ6RV8zaHo5WDNEVGFYdTRXQ1RrRngyTHlRdmZlTnpmaVctRV80X2VPSlRzYzYwYjJ3WE51UFRpTTBiRm1BVFNTVVE?oc=5",
+        "domain": "www.fool.com",
+        "publisher": "The Motley Fool",
+        "publisher_url": "https://www.fool.com",
+        "language": "",
+        "seendate": "20261204T192417Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Five workers killed in ‘gunpowder accident’ at Russian nuclear facility",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEU4dHQzQndsV1N1eEFxY0dPTVcxNkJ3T2NHQ3hXVkc4c091YVNCVVdxZ3NEVFJ3YmdfVndHdF9fSTRlNkJSZGxrMm1IQUIySDJwMUpsdEhGZHdiVmkxQkFwM0xqQ1Vwb3RleUlUdUNWaU10RUU5TEM3a2ZKZUVvNFd3dHdWOXNfQWpVQlNpMC1VZFJLWEFiWW81UDg?oc=5",
+        "domain": "www.independent.co.uk",
+        "publisher": "The Independent",
+        "publisher_url": "https://www.independent.co.uk",
+        "language": "",
+        "seendate": "20261204T154400Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR0dFMHpIQ1llUzBTYWZBU3lzT282cjlhSURJUWl4VlNWWFgyNUlhZ1BoQ3Q4dTg4WXpQUjVtdG9PV3h6VWxGYUdPMGxiM3F6V01TUWhydjhPbzR2cEtZQTJxUDV6TXhNOE1ET3B5NTFNU2l4Mmc2Y3hUOU5hYnpGYzJwdHJnaDFPS0pPWXoxYVRNRmtBMXJzcHhSdzg2SWtMbHppZ3FOTjktYmNleG12SF9sUFphaDB0dXZPN1dIMkoxZlFNSFNJdGVIVHlBaDlNVXFtQzZIUUxWWXJMZzZfWkM5WWc?oc=5",
+        "domain": "www.latimes.com",
+        "publisher": "Los Angeles Times",
+        "publisher_url": "https://www.latimes.com",
+        "language": "",
+        "seendate": "20261204T175900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Shine joins CURIE project to explore novel fuel reprocessing technique",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmhLOWVDcEFLVDNvelI4Rl9sRDFJNGhCa2ZfYkFXRmFCOHA3VjNkWGRGMFJDajJHTndMWmhVQTdZejdOdTR2bFltcWprNW1tMmNsN0dBYm9xWW1iRzlQd2ZrSGVtcHFvYzN0ZVR5RVVCYmJQU0N2RlY3V25jM2dzYmx2R2Q4SEhhM3FrSTJEVVdGZ3NaX1QxSnFaZ3VBcEVhWUlWQUZUSVN1c1B6Ym5kUHlQbGZsXzlrRXlobA?oc=5",
+        "domain": "www.ans.org",
+        "publisher": "American Nuclear Society -- ANS",
+        "publisher_url": "https://www.ans.org",
+        "language": "",
+        "seendate": "20261204T153600Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Five staff at Russian nuclear arms research facility killed in unspecified incident",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNlc3blluSElfbzdaQ3U2VXFETDFuZW5faVc3LTlVTzZpVEhMa1N3T3BUclhaZnhDc29hbjNYdHh5ZGxjU3dQa3NTcUZ1RkVDUlVvMjlKSUEwUVFMeG1VN1ljY0VuNlRLV0NOc1VRQjJYNnFHUVRSeC10SmctNXAzZUdRcndRTHFHWC1Xdk9zd0tCUEp6bF9PTl9kQmVKZnVCXzlvOHdtenY0LWdQOUxGZHZMVkJwQkpjRGNSR9IBwgFBVV95cUxORnk2cWdXalpKWU9DQUxHd3QyNG00ZGxIcnQxQWtaT0V2djRZaWhMWHUyTnR2bDI2eDdMekt3MW50dlVzOUJPYXB4ekpxYWJZU0VGcGc5RWVxcXVWbU9HTkY5WHVpazRMZFFEX01QZm54bXJtY01iNjkwQVBKTHRabmJHSnhpNTljRTZjakJuajFVLWxKdEFOZ3pWUmJDcHB0MkI4MWxNTnBhREVnd3BHR0FwaFV4cGFlZm13VV9wc3ZzZw?oc=5",
+        "domain": "www.cnbc.com",
+        "publisher": "CNBC",
+        "publisher_url": "https://www.cnbc.com",
+        "language": "",
+        "seendate": "20261204T104612Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Blast kills 5 at secretive Russian nuclear research center. Was radiation released?",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTkNEU2FmQzB6Mmh3UDVOSUdIU0pWcDdzQW9nTVdBem0wWF90dEtuRVJtd2FGSWxpVGo2N0xXVWJiNG5pQm5tNnlIRFNjTXZSR2JlSVJYem12SnRvVEFFMWIwR1MwREN5RGktZzZLdlFjbExJMVpKQVhKYmdObzdCRG4tMlZhSFdJbEtPM1BpNEFURDBGVVVEaHVkeEgtUkxoeU1GRWU0VFlabUR5aER0RDhiSU9UWXVETzczUXQ0REkwUzTSAdcBQVVfeXFMTVcyd3ZUeUdEdUpCZ3J2cDh6ck43VmVlbmtzTXV4bDhFRWZzS0xNTTNKN0JPZzdyQWs4eWNSdFktOWlMWDR2TGNPTW5fdEUxT0VZRjJXX2YzUlhlcm9qMGpMLVJ3ZVAwZldUaEwyZnRaZFJYaWVCOUlTM2thenpTNjNwWFdXXy1RSk1NemhDN05QUjZiOE9NZUJkQWNCQ3BVUm43THdzR19kamVaVkYwUnhiZUgyRDVMNWhHQ3ZNX1R4TzFka3p6ZU5FUlVjUHNib3ZMQ3VORWs?oc=5",
+        "domain": "www.cleveland.com",
+        "publisher": "Cleveland.com",
+        "publisher_url": "https://www.cleveland.com",
+        "language": "",
+        "seendate": "20261204T153000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Laser-assisted nuclear magnetic resonance reveals a molecular clue to therapeutic antibody efficacy",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFRydmdEbWVnaHhfT3RYMmd5VmI4TFA4dkRpdHJYSFZBelVscDYyVTg2UmVGT0t2RlUxQXlCQy1vRk03T2Z3dm9KcGJHUHYxbHBRX2hLV25IN09UNnpSU3c1WWJFVFFpMW1KdUxpYW1veXpXaVMta3Q5RTV5N2lfcHZTTm9ac3ZiWjE3aw?oc=5",
+        "domain": "medicalxpress.com",
+        "publisher": "Medical Xpress",
+        "publisher_url": "https://medicalxpress.com",
+        "language": "",
+        "seendate": "20261204T190013Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Munitions blast kills five at Russian nuclear research centre",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNWl1b1k1d21fMlp6aXQ2N0hxR0hPNDNWS1kwWjRTVXFULU1ReFZheWdxajZ5dXhmcFJXR3g0MzNkSjFSZE1DeGI2THdJZXhja0VMMUhEZzhRTXhfdWxzZl9NV2JiN3Y2dFV0dlU3c0ZMVDV4V204bk1fRnZrMUpiVUNiSHptaXRfdWtRS0xlamFqWnBabEtQVU42bjZ2QmNEQWktMzZhUTFTdkRx?oc=5",
+        "domain": "www.euronews.com",
+        "publisher": "Euronews.com",
+        "publisher_url": "https://www.euronews.com",
+        "language": "",
+        "seendate": "20261204T091600Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Department of Energy Awards First Civil Nuclear Credit Payment to California Power Plant",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQU5WYmVfcnN0MFhVYlpqRElaTFVqd3dCWjMzeEpIV3FfVlItOFRTZDhwTEFGN1lCUWp0THBhUlVFMi1mbFRiMjF6emh3VlJnSURsd3FqVHFwSWs0enBDajZjMGhWczBKYXBSR2hXVUdtSFk1SzY3ZTZpb0dKNXUzcUlsQ2QtZFZLRkZVNDh4NlJ0d3JlaXV3OG8wZVZEZzZrUV9RM3Rtb09OVElsMjg3aWNPWVpGSFBN?oc=5",
+        "domain": "www.energy.gov",
+        "publisher": "Department of Energy (.gov)",
+        "publisher_url": "https://www.energy.gov",
+        "language": "",
+        "seendate": "20261130T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Doosan Enerbility gets funding for dedicated SMR plant",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYk5sRTNYU2VtVC10UDNDZnpZLUhlRVY4N2dXc3JIcmhJcGMzNHNFZkI0S0wwc25YRXpnbGZCWEJHTDBzWnFhaWRKNUJZNExqa2pFVnFSNTVnQklub1l3QnpFS245NDAzbXJfa2ZUaXlWR2UwZ2tnd1VfVDNSMVlDYVQ4WVVNdzF6b2dnSUlEZ2NYWDRzYWI4UHZRdHhlT2s?oc=5",
+        "domain": "www.world-nuclear-news.org",
+        "publisher": "World Nuclear News",
+        "publisher_url": "https://www.world-nuclear-news.org",
+        "language": "",
+        "seendate": "20261204T172912Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Jensen Huang Reportedly Held Security Clearance Granting Access To U.S. Nuclear Secrets Until Recently",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRFR6RVFYSzhZQ19POHJvTW9fbXU5OWNJX2tjaVlsLTdpSThjakRrbjh2dWZUcUNPd3BudkhXd1FSSHg4Sm5CZjdOY3daMVFaaDluY3JSbnFhZFdHSHE1WjNZbGdQZEJFMDdXdmhXVEZGYWR0cnB6cXc3TTMwZG1jTExCWG1xYUgzODdfa0t1WWtUWkp6N1lWd05XOUJVRGp2ZUhWa0pJVGhnSlpNaFVzZlVyd1EtQ0JfcDZLY0FhaFFuSUpXa1ZROEJNUmpCMzFpNVMxVHg1Q2xvWElSdngzTDV0TGFsRHdad3c?oc=5",
+        "domain": "www.forbes.com",
+        "publisher": "Forbes",
+        "publisher_url": "https://www.forbes.com",
+        "language": "",
+        "seendate": "20261204T084540Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Emergency at Russia's main nuclear research centre leaves 5 dead",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXpWWDZNa3VKQ25WVFBlLTBsOVNTbGRRSWpVc2M3QmxmeC1IYV84MThGaXBWT1RVR19BRkxmQTVnRjJOaWRkaHRPVDNKUWJ2WklLUFUzdkVTSDA0bEZCVTdNT3FINE1JWUg4RlJaWFRrUmtlY19qZnhob09YVjY0T0EtTEw0TWFPNk9qVGpGYmRuZw?oc=5",
+        "domain": "www.cbc.ca",
+        "publisher": "CBC",
+        "publisher_url": "https://www.cbc.ca",
+        "language": "",
+        "seendate": "20261204T105729Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "First TPNW Review Conference concludes successfully",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CTVJiNXA2OUpZTkNWNTB3ZVdjMGJJa0tIX3hkSGxwbEg4bnZGXzA5WTkzNlk0WDlpWGlBVGVyXzYzaWMyTmJ0VlFIOVZKNXZVMmF3WU5jQ3ZZYkYzOWxzQjE1RmVYWmROWWs4amJjdzV6aU5ORUhURU9hREtuZw?oc=5",
+        "domain": "www.icanw.org",
+        "publisher": "International Campaign to Abolish Nuclear Weapons",
+        "publisher_url": "https://www.icanw.org",
+        "language": "",
+        "seendate": "20261204T153929Z",
+        "source": "GoogleNews"
+      },
       {
         "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNzBuY0tzcGVIbXkzTGZBSnMzRmpPSWlXdkRWS05WUHhQNEszLTFSR1FURktfQ1JWMnQzcXRyMy15UGZlTWdVY0Vab0Q0NUMyM2RRaHNia09vZjZoLVpzb1FTMk1kdEs1QzlqRWp3UGlpRTJPWXpDQ1JWLUl0WW5JWnpNWE1acXJvb2pSd1g0bUVXeDRoekZDcHpha2hpV2FZZ3R4d0tyXzdIa2dvclBVSWtiWjdwVG5WRFp1ZDlXT2s5NDk2aFhKWVdmdEE0VU92Uml2Z3NXMnMtUElLRlVQZXJSUQ?oc=5",
@@ -41,143 +509,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "EXCLUSIVE: Duke moves to extend life of North Carolina nuclear power plant by 20 years",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYldOSmJKelVwWmo3aC13VE9nQjVqbHh0bk9vWEdRaHRDWFZSV04ybldEaG50bDlpSklva1I5MXVkNldweFM1UVViYzRrTEZVSzZPTDZ2dDktTW9HYUVEMUJjSlMyaUMyR3VNbE5yQ01fdjFxcHFrRkxkb1N0VTIwTGJHWl9abE1TVFlHbFlRR004bnBGLWd5cTJ3NjRURURFVmxfdTNzU1Y0MnNTalpfSUZBN1RHRUd0ZmlfSEJn?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
+        "title": "‘Serious Consequences’: 5 Dead After Incident at Key Russian Nuclear Weapons Center",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZSXZkcWhpMDBCb1FaWjZPdzFRQkxqOU1VT3BxdW9FcUlDY2w5NUI0T3VMeXZrenBjLXdCV2U5U3ppbkFLZE9QbWd0Yw?oc=5",
+        "domain": "www.kyivpost.com",
+        "publisher": "Kyiv Post",
+        "publisher_url": "https://www.kyivpost.com",
         "language": "",
-        "seendate": "20261202T214800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDZ4enZ2VjR0b0o3ekc0WE52ODc2Y09kNG5obFNScjBIY194OE05LU5lTUsySWxQaUxaQmNleE9wa1ZOSTVwVzNqc1RDcTk3WVhycHJXeWdDVzBPLTdMdnJ0WEJJbkhGRThMMUUwZFRBUXpZRW8zdTgyTkVBX3JlcXE4bS13bllXeHBtYmczYkZpMndxbndFZ3hJZlVrUmpuLVRnQXUzdDVmMmVIdXNaMGdIQXhVbEZh0gG-AUFVX3lxTE1VMzdLZ0lQdk0yRjBGQW5VSGtMbnVCT1gxMFlwQ296a005NDRwUzY1cFp6MEdBbFZmaU85S1o0Q1ZTQWRCYjRTRUpOT3NHaWtvZ1o5ZHFfZklzWlNqRGQyWHdyS1FJVjJ5LUtrOTQzUXhEMjdWOVhXQVlVal9tRWxENEMyTjltNmF0WlZKWDNLN0pHc1VIQldvSUNMWFFIYTlRbkU0dkdDSll2T0ZxY29KRHplSFQwUjlYeEhhZ3c?oc=5",
-        "domain": "www.aljazeera.com",
-        "publisher": "Al Jazeera",
-        "publisher_url": "https://www.aljazeera.com",
-        "language": "",
-        "seendate": "20261202T224215Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Feds select Oklahoma, 2 other states for future nuclear energy campuses",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWtyRDFCVGhrSDB3ZlVEZTVwcWVKQm90SzdXR0tZRm1ZamdqRDdzUXJvM1lyMWJsZUd0ZlM3YWliN291UHBJeWxqQ05yWjZ2TTlRYlU5dVlEOWVvdXhIam1wa2ozSy1yZjNtU1gxX3hIWXpQclNKcGJpMkE2dTBxT1E3a0oyVlA5UjZZMEc2aTRjZDAwOXlnN3JCbTFCdFlTRl9HQy1sSkVhR1kz?oc=5",
-        "domain": "oklahomavoice.com",
-        "publisher": "Oklahoma Voice",
-        "publisher_url": "https://oklahomavoice.com",
-        "language": "",
-        "seendate": "20261201T230102Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Louisiana misses out on nuclear campus, but state officials see promise for sector",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qNGo4NVJYc2hDaXpsOHdEZ2NvU1BzQ2w1N1lrVmtOd1A4SFNJT2xVRC1jZzNNT0RyY09RcWFCbWVoWGxpVEJBNFRaQ0xCNUpPOG5VSEZ0MGFsVkNOelB4YlRKR2xNNkla?oc=5",
-        "domain": "lailluminator.com",
-        "publisher": "Louisiana Illuminator",
-        "publisher_url": "https://lailluminator.com",
-        "language": "",
-        "seendate": "20261202T190509Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Idaho not under consideration to host new nuclear campus, DOE says",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcTAyYWdIZVNEbTYwV05KR1RIUkhyN28wREJBZUR5NDF1T2pON0twQVA1a1ZmdlpfZ2w4TVJPQ1EybDR0bVpZb0ptdXdHMEVOOWVjZ1FFdk9DWkxhUW55dXlPVjJ3bUtZWFVEel9EZzRtekc2cmJpYXlPV2IzNEtzVmZxN3U2YkttcjJOc2dsX1lBSER4emdmcmxJeGlMTzdOVGo5T1NwaG4?oc=5",
-        "domain": "idahocapitalsun.com",
-        "publisher": "Idaho Capital Sun",
-        "publisher_url": "https://idahocapitalsun.com",
-        "language": "",
-        "seendate": "20261202T180454Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "French parliament boosts support for survivors of the country’s nuclear testing and UK announces independent inquiry into its testing legacy",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQl9zUWo4OTFVSzJvYWd0Z1k5NEhodkZfb0IwOG9LbVBSSDZ4SHUtWUFMM0dMM0t6MDUwam1kcXpYM3pna1o3VFNtZ1J5aXlVQjdCcTVIT1k5WHFhZy1rQjJuNnJ6QlJSWEV0TzV2X3ZVMW5OZjFpY0t1ZUsycF9tQW5JY3JKeFFhNkxiUl81X2VndHBHdm5hOVA1eFM3YkZLN2JDcVBTSGIwSGJMUmI0Qmg4QkwweXlZME5vb3dVRE1ObnlpSWVQMVpTY3YtcHA5Ni02SkJGMDZ3U1lwOTU5OEZkOGhBaF9EQVhOejZQeUNPakZG?oc=5",
-        "domain": "www.icanw.org",
-        "publisher": "International Campaign to Abolish Nuclear Weapons",
-        "publisher_url": "https://www.icanw.org",
-        "language": "",
-        "seendate": "20261202T230307Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "STATEMENT: Archer, Hilbert Highlight Oklahoma's Nuclear Energy Opportunity Following DOE Selection",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yYjJ2OEJpQXJrME1DOUJnVU02bGFuMzFOdVU0UUlwNDhmeXNETGc4WDRuRElvT01FSmdQZC1DVng2VHV5bTlqOXJ1RU83VkpTU1U5UER5bnE?oc=5",
-        "domain": "www.okhouse.gov",
-        "publisher": "Oklahoma House of Representatives (.gov)",
-        "publisher_url": "https://www.okhouse.gov",
-        "language": "",
-        "seendate": "20261202T180129Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Fordham Welcomes Archbishops Praying for a Non-Nuclear World",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbjd6NWhLRkZ2X1RNS1VkWlFUSDE1eWQ5U0hZbF9FeXduZEtlSVFfUHlWR2V2Z19SRjRkSUplaXhIVTNBek1NMzBYYlZJcmYzWVNPZHQ5aTdsZGZrUFgzSmxwUVZoTlRoNlgzTW41N3lpWkh6UFNHRE1KRTUwY2RYR3J2dkZack13aTlHM0liZ1owa2dRNE1KN3Q5OVpZN01qODZN?oc=5",
-        "domain": "now.fordham.edu",
-        "publisher": "Fordham Now",
-        "publisher_url": "https://now.fordham.edu",
-        "language": "",
-        "seendate": "20261202T211724Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Tennessee remains in running for U.S. nuclear waste site",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbTV0THNMZ0RtQWdlV0hqTXl5WHBiSVlUcFdjdG50TTFtV1ptTDlqMlZCYVRmOHI3VFd5Q21xR1AxZkxIZERaOUs5MFlVT1UzWWtFYVJXbV94bnFXV01pYVRPSk5Ranp1TU9WQVd2WThHN2xYTXFhTVcwVXJ6YmVXUUdEa2k?oc=5",
-        "domain": "wpln.org",
-        "publisher": "WPLN News",
-        "publisher_url": "https://wpln.org",
-        "language": "",
-        "seendate": "20261202T210142Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Maritime surges: Bluecore Energy, Tesser Atomics, Ocean Atomics, and ATLAS",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0NzbENFbnlwLTBhaHVDSklzVlNmMjhxcDcxT042VFlzeXlmaHFRTUpTYlp1NkcwUkJjTHplWVBPSFJTY010dmliTlROU01HZW1qX01oMGMxbHZjNXV4d0dZOWp4dEM2WDhRNFZKT0ZvdlM3cVZxZkxVbVJ4TlI1bktyM1ozX240SFg5bDRSRmhtQzgtcTN1cld5TzlhMWxhckVGUVlraThuOFF0Y3c?oc=5",
-        "domain": "www.ans.org",
-        "publisher": "American Nuclear Society -- ANS",
-        "publisher_url": "https://www.ans.org",
-        "language": "",
-        "seendate": "20261202T200434Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "China’s Nuclear Buildup: An Old Strategy Facing a New Adversary",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTWh5SV9oejZiTmlRanRZQU50ai02RDBsajhkMVd5OEdGY2RsVFhkRE1pYldjXzlaZlYtX19YdUphQnVRcS1WazBhMWlRcklRZHBFTG8ySXBzUHJDR3dGU1hwRTJpRThfSVpfSkFVMG12cFl6ZWZYVUpueHpiRkl0SDVJajFmc2dsRS1vZWhhSWlGSmJSTHM4bg?oc=5",
-        "domain": "www.prcleader.org",
-        "publisher": "China Leadership Monitor",
-        "publisher_url": "https://www.prcleader.org",
-        "language": "",
-        "seendate": "20261201T100004Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "South Korea says China has not accepted North Korea as nuclear weapons state, Yonhap reports",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdEZDcV9jdXAxeU16aElSdHZzbV82LTRjNW5kam1fSDlVSlhhZlNia21IbkozcTRRZHNhZkg5UDhIRTZuNlFFNlUzazZxNDFjN1F4VTdnXzAxZXh6cDNiN0VJLUlJS3lSRnlqbk1CSlpTM0dvaWZBa3M3Z3FRUnh0aXo5Zkh6SXFlUXMzRFQ1T1JxRHFaczYtdjlEYVQxRVluV1QtUXdieXFvTVBkWVF5ZVJHUDVDd2Nydkw4TnhIZ1NIUQ?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261203T031200Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "New IAEA Agreement with Copenhagen Atomics Aims to Strengthen Knowledge on Molten Salt Reactor Technology",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVlBOX1BrbXdKelJEV0kyNTN4TVdETWNGSnpjRFh0cnlIa2FwaHhhT1hFSlhpdi1RVjctLWVJVEFlS0R1bmY0cmhwQ2l5bmpWdkluaWRETDY5WTVldXA0OWxwcFdsQVg3bFZDZWZrZ3pXeUlPMWhvZ1ZwenpoWUxMcGItdkRfTXhBNGJNMEZKRWJRUGZxR3ExN0gyOE1mczItOFlhenU0TEpLTVo4T1k5bElIa0JhZmUxR0I3WlhDVExNUmE5LTh5WUtPUElWN1cyRldmcGstVU1xUQ?oc=5",
-        "domain": "www.iaea.org",
-        "publisher": "International Atomic Energy Agency",
-        "publisher_url": "https://www.iaea.org",
-        "language": "",
-        "seendate": "20261202T133624Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Radioisotopes from Cold War nuclear tests serve as paleoenvironmental markers",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNHVLNkQ0QWZHQVhueE1CZURob2h1LU10ZHB5ZnZHSEsxdmtyeWdPQ0JzOTRrdG5ENDFtNmZFbk9xdWl5N0VQeVg4YURMTmVSaV95THRZUXhzci1TTDJUbnBvWHFidVBUaUhRZkh3aURYQzJZMWJ5LU1yZHd3ZkNtWEZpcGRRZFFwV211WkZJR1p0aGxteHczY21Sdk9xZzNfNmdURjBNcUppS3lsaHZZWDQzSGJKam8?oc=5",
-        "domain": "www.ans.org",
-        "publisher": "American Nuclear Society -- ANS",
-        "publisher_url": "https://www.ans.org",
-        "language": "",
-        "seendate": "20261202T181445Z",
+        "seendate": "20261204T110313Z",
         "source": "GoogleNews"
       },
       {
@@ -189,498 +527,158 @@
         "language": "",
         "seendate": "20261202T123000Z",
         "source": "GoogleNews"
-      },
-      {
-        "title": "Denmark says it will sign nuclear deterrence plan with France",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMXNCQkhuZU5BQ25IM0dUTHZ6OVdtWW11LWI0YmtiWlpONjNtREFvV0VjM0ZhUTc4VXZ5dXBWRFpVZXd2YzBTbEdHTXJFSGl2Y19qbG5FaTZnQkhOMHB3OHNhR1BTNjUwXzBIQWtwYXhKRHNnTlhkQ00wa0dJcHpVVXp2SVNuN2tkTU1mQXVDRFFjWGdSeDR1a2R5OUVxOEh5Z1VNQUIwZGg0djRmRFNj?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261203T062000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IAEA Nuclear and Radiological Safety Leadership School Held at Nuclear Plant in China",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSUtDMWNjclJYaDNfNTNBNDBGTl81TVlWV2wzQ2lpQUVJMEJaNkNWNUtkdmYyUGxyRkMtOHJmM1VEbk5lZnN2S3oySElQYWtuUDNmdUxEdU42cWxGdUhjeERUaF9RdmF4VURWTzZ3eVkyVkV0SDZQV1VKR2l2TWFGNEd3X1FtMFRnNG9jY0ZDZzVyM08teWtKNFdPYkFfRXJaTGFYbjJmWGhYUU1UQVJpbHhOaGl3dW5JYkFRQURsZw?oc=5",
-        "domain": "www.iaea.org",
-        "publisher": "International Atomic Energy Agency",
-        "publisher_url": "https://www.iaea.org",
-        "language": "",
-        "seendate": "20261202T102159Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "TEPCO plans outside majority stake in non-nuclear holding company, Nikkei says",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2lnRWNPbzRWUTR5V25RSnFmVkdqT1dQVDNDUVYyb2VxZnd5Ti1hc0RGeWtOUjh2SkFBeEsyWUV6ODR0VXM0UVRHajJQUlVPR0dmLVpsc2VOeThMSklIcUxWTjVHR3FtZGVOM3NPblk0ZFhkdkxGR1hCeWtHaWZEdk5hVUZBNENKMlltdjFnRVQzOTd0aVhHSVhfbmVlTmRIVWRYUEpqWUttcEpFelRQWlZfR3JYQ2Z3R011ekVuS0FWLUF3?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261203T032800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IAEA Uses Nuclear Science to Assess Nepal’s Water Resources After Devastating Floods",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTmVUZWdVM3pPSC1LTFN2Y1EweThRcFpRSkg3QjJWTEZSN3VTVVZEdlBkT1ZsdVowUUx4UVh4bVZDdDhtZmFkVHFaS0owTmxZZFgyU2g2bEIzcnhRQ3FObUJXVkVFYnQtMnhqaS15WmxUcXBWQ2FnN01FUUlkd3BUNUdzc2ZZTTZnUHBHRms4SlhkZmZwM2lrMkZRMzV3eGgxRWtoNFh1OGpxQXpCMlVCTmpDcXFxVVFENlU3YmxFT1ZUSENlNlNVYg?oc=5",
-        "domain": "www.iaea.org",
-        "publisher": "International Atomic Energy Agency",
-        "publisher_url": "https://www.iaea.org",
-        "language": "",
-        "seendate": "20261202T093950Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Parliamentarian Conference at the TPNW Review Conference",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zOXp2SHhSRWNQMUEyMWlTWDRIV0k5XzB1QTNWc01KRWJsczd4c3QzREFXQUtPZDV4dmZRc3NBMnptS21jVVJzUllpbHhkWl9rSG50d3pKTXQ1bDJCQ2pQNGJhZGs2ZlN0emdtbS1kSmdldEhJ?oc=5",
-        "domain": "www.icanw.org",
-        "publisher": "International Campaign to Abolish Nuclear Weapons",
-        "publisher_url": "https://www.icanw.org",
-        "language": "",
-        "seendate": "20261202T230307Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IAEA Follow-up Mission Reviews Finland’s Nuclear and Radiation Safety Framework and Radioactive Waste Management",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdzh3Z3Ytb2swUEtnQ0ExenNvQWtKRkZEQUxEZy1KZzlOdVNhRjctUTJ3SUpPZzhiWGhwbVBzVldDbWVKNnZRVjNyenFYLTZUaVBudmpvdVhJQXFRU1d0eGVGcmZKZ0JFZDRjTWJ5bkR6RTNKWjNxX0c2Nkxrd19uVmVQN2dwQVJvQmpUSlQ1bHdVZUh4TWxoWDlYWGdMUmNVanlrdjd3ZF9vYTFsQUc4NDIybkJpQUJ0MGJoNUFQSVI3SVhpVVdaVVdtOWcwVF93eG5LeXJCSmJoVzMxaEprdUtkcjh6eEZ2Tlc2cEh3?oc=5",
-        "domain": "www.iaea.org",
-        "publisher": "International Atomic Energy Agency",
-        "publisher_url": "https://www.iaea.org",
-        "language": "",
-        "seendate": "20261130T160547Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IAEA and International Laboratories Confirm Marine Monitoring Data Reported by Japan under Additional Measures",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYWtFTzgtdGQyZEY1WmhvOUJXUVJaazhBZTNiR19RZlN5cE1ncjVDUW91UnpUWXZUMGNXdkgxVXpfWkZHR0tRNHJqN3VnVlNKSU9KV092Z1RpRTYyUDRldURaNVpqRHlDLVh5UXlSMi1xOVYzbUl3b0dmeVB4OThPOWFEV1g2cENnUkhLeHIwVFIzNFVoMXpVVGxBNGlVYzhic2dRT0ZsTHJldXdxd3ZSaDMyUjdlTzUxS1BWRG1oMS05cXR4VGwtR0JUUFpKVm95NEFzVUtXeXBIc2xwQnFVVXMzS0ZGTUJzYUN3?oc=5",
-        "domain": "www.iaea.org",
-        "publisher": "International Atomic Energy Agency",
-        "publisher_url": "http://www.iaea.org",
-        "language": "",
-        "seendate": "20261201T073941Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NASA wants to send a nuclear-powered spacecraft to Mars and beyond in 2028",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRV95X2dpOFh4T0FXZGZ0VWJIclREOGpUTC1mWWZyZDdVcEJuRUdSdGhMS204U0ZDQ0NyckxaLVNMX2hfN204LTlFb0VXRkVCTmtJRTN5R2U4RVp2dkp0Q2diQ1ZqV2k3OTg5UG4wUEdWNUJzUnZVcTQwanVfWnVWT0lUdXlfNGo2N2dDQ29QZ0gwRXdMeGF0UVh5LTRqRkluM2NHSlJCS0Z2ZnpTZXVSWkxnaE5XUHlxN1hWNmtDamlDY2dtWjBMMmdlZU1BWXRWSEdQZnJsbmFYbnkxMlBGN9IB6AFBVV95cUxNdm9tR1NOdmg1WGJtNW5fNS1KV0ktU28yUDZENWdsVlQxOXB6VWk5SjI4N3I2UkNRUnVfSHNmYWZuMnBNSFR2N0M3OEJVcVZaQjFWWEN2SDJ3WU9XSS1GdnVoa1VFeGlDMWhVNEZQT2ZVYjJ6TVY2OTI3ajlLMXptWVg0RGlsbFViUE1xNjllanlsNTUxcVhWejdRNXNMcmJhZzMwYU5xejRHNWN1Nmw5S2ZWQ082bmZXNTNxQlBQNFdrSkdTYlZuRGJXa0RGNXhVS2ZzdzZQbGpFMTRxdU5obkRoU0dlbUNH?oc=5",
-        "domain": "www.houstonpublicmedia.org",
-        "publisher": "Houston Public Media",
-        "publisher_url": "https://www.houstonpublicmedia.org",
-        "language": "",
-        "seendate": "20261201T141627Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US pushes to arm its largest attack submarine fleet with nuclear missiles as Africa defends its 30-year-old nuclear-free zone",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNk16VFJNempsSkRCWWRBTVlhZmdSUGRNaFprQ2Fvb2dBLVJmaFJBbHNfNTJjQkhBMlBVNzEwZE5fX2NJcnJTRmN6SFdVQ19tY0JiQVVMVVJyQklSNVM1QzA0UHRoemJVU3h3SlBtVGJjQ0o1OThjOTZpLUNVcklIcUFJUTdvb0lBa1pqNHV5NEZIdU9LOVVfWGo1Nkh3Z2hFOVNDZGpZa2FJQkprQWVNNkZ4NWtta2xQNGZRcEdTREJRc095Z29ZRlBEZXY3U3V0elQxamF6aw?oc=5",
-        "domain": "africa.businessinsider.com",
-        "publisher": "Business Insider Africa",
-        "publisher_url": "https://africa.businessinsider.com",
-        "language": "",
-        "seendate": "20261203T061349Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US senators expect vote soon on bid to block Saudi nuclear pact",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzNyVVVOd2pISlRxR280dTBWdTBNNmppMmRhbnFuOG5URWRjRTlOY2dNcXQ4ZEEzRGtIakxNVnVzOExyS0NYaFJNY1BiaHBYS3pxMGlvYi1KQm5RVnNrNzdoVkJ1RVVHXzlyZnQ3OXBzSXBsZFM4bE1ETUp3cU84dEtwdGdlOEhIcTlQRFZEZTVVZW1DVWtSa2ZCYWE1RmdjeUtPX2dYai1HLUU1RVhMaw?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261201T204840Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Paraguay orders ex-first lady to house arrest while probing illicit enrichment, money laundering",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVk8zU19xUkFpLUM5aHV4V3pQMlMzcVNjTFFJczNnZlVEQ3hNUzVEZ3FBWl9JYlU4X1R3QnptZnpiUzNUX09QSEx6VTdwNklLb1dlZTdHdjNlZVh3c3VyUFRWX1Vha1VfYml0MG9rUnptZVdKWndGVWE3UEpNOTFLZ2gxSllQY1N2WXR5cEhNVU9PbWxLYnQzMFJYY0pIdXhTYWtJZFowWHlkWHFGdE80dG04azVFNjItSnVUSGtZRQ?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261202T233220Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Utah, Oklahoma, Tennessee chosen to host new nuclear campus, but Idaho not named",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbDRtYjhRdENvbTlPMUVhc2RSd1BPeUxfMnR6dDNWVlMxTGU0bmhlR01hU1NEU2NVdWRBd3ZtbHVkd2hwY3N4bC1pODRlS21kUUs0MWlQQU93MlUtREYxTE9hT2dpSWtSRzJtUDFCbWE0bzNZZWJucXEyTG53cVhJNFR6WnVUOUlBTTNZM1lxOWJweEotd2otZlNWMktkak1zbFNaZ1ZvbTNaWDJGVlM0M3JGTVpaZ1ZQV1NKQm1fdm9nWWNJclZwOERmcw?oc=5",
-        "domain": "www.boisestatepublicradio.org",
-        "publisher": "Boise State Public Radio",
-        "publisher_url": "https://www.boisestatepublicradio.org",
-        "language": "",
-        "seendate": "20261202T205600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IAEA ATLAS Initiative Holds First Steering Committee Meeting amid Strong International Participation",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU2s4RGZYa3FZWVdLUUtMZkEzMmMxNTJDVjZyRUd2UWpsM0lUY1djaDU5RzdUT24waThVelF4cGtRZENsU05LR1JUV19HOUd1eUdkU0NrQ0ZTcjhMbGVFSDBaZEQ3Q1YzaFpNanVSWXBxTWZUaC1BSEFwSHVUQzlGN19raDR2UFJWTFZKTi1uR0Y3MjhlM0h6Sm0yZUF1dnAwbTBxYkhnbGZIbU5wdl9LandncVpEMzNxYUxVMU1ER0RXa0xaTEpOdmhSdVU4NVJTUTJwSW8yOElrRkdIaWVz?oc=5",
-        "domain": "www.iaea.org",
-        "publisher": "International Atomic Energy Agency",
-        "publisher_url": "https://www.iaea.org",
-        "language": "",
-        "seendate": "20261201T093909Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Idaho not among three states selected to sign DOE agreements for nuclear campus",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbVBKdngtVUdtWDEzRWV5SXd0OXF4dnRkQk5xUEpCZlQyQlRaMmFqNDg2TjNNNU1ackJfZHN1QkxzRUVYeExTb2d2bFB3azVBSUwtT0FtRW5CLUNaMWdWRnZMclBNS0VTX0xObm92Ujl5UDVSalNyWGdVZ3NyYUFRcFM3TmNEUWtIVlo3WXZoZGo2QjlhcEx6eW1RSUp4UDNES3NhcVNKM3hYMUpoUDgzTXpXZElQWGhycE5V?oc=5",
-        "domain": "idahocapitalsun.com",
-        "publisher": "Idaho Capital Sun",
-        "publisher_url": "https://idahocapitalsun.com",
-        "language": "",
-        "seendate": "20261201T225307Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NRC issues licence for world's first commercial laser enrichment plant",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0NUWFQzV3p2ZUptYzQ2bElFSElUNWJTVGJ3bDZidC1kT2RIYS1XLW9XYVBJUDZwbWwteDRiT2FqOGVtaFZUVGxpdzlSbEFGSzFUcE1qNkNjRG5TQlhvT25NM1pTZHdQN1RLZW82MEpXa1RqUWJqaGp3ZmEwZklvMVRaSkZQTk1jdTFqV1B5WFItYW1RVmtTa3V4WXpaWUt6bjJGZTlFcU5PdzFRZ3c?oc=5",
-        "domain": "world-nuclear-news.org",
-        "publisher": "World Nuclear News",
-        "publisher_url": "https://world-nuclear-news.org",
-        "language": "",
-        "seendate": "20261201T100557Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Oklahoma nuclear campus: where will waste be stored?",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BakJTTGhDVHRFUEQ5NTZXMW9XREJTLXh2UTNVVlZEWi1uZm4xaG5VTE82THE3Um5JYmlod0pJVjFnTE0xZjJ6V1ZPU2d4bWlxTXpqOVljWWhVNjZIdnNLMExpX1dEaFdCNmtvZTlmZkljVUpwa1lzbXVR?oc=5",
-        "domain": "www.news9.com",
-        "publisher": "News 9",
-        "publisher_url": "https://www.news9.com",
-        "language": "",
-        "seendate": "20261203T000130Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Duke Energy seeks to add 20 more years to operating license for Brunswick Nuclear Plant",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWFJSzQxblpFZmR6WFFqSVVqNGRHREp4U1QzSEFzN1hndFR2WlY4enByaHpTVWR3Y1hpU0ZCX0pvbXNaV2JRR3l6MmdYNTRLZXN2MWotbmRYTEQ1OHE4T29WSV94Q3F2cW9UNFlXTi1Uem1Xcms2SlJMTGpOQ0dZNzdpcmR0ZWEzdG9LbFRQb3hqU0xLMFlvUVFLOXJCQ01YT3JyTHJYdmowUTI5X3VYbFdQN1ZpTE1WVHFDYVdLWXBNc0k?oc=5",
-        "domain": "news.duke-energy.com",
-        "publisher": "Duke Energy | News Center",
-        "publisher_url": "https://news.duke-energy.com",
-        "language": "",
-        "seendate": "20261202T190423Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Tennessee named finalist for nuclear campus amid local concerns over waste impacts",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPU3lCc3VLcHZkZzZ2MzV1dUs4VC1PMmhoRHpOcXBpWkJYVlRyTjJ1X3NCUUotUnJ3blZxRzJUcDhZLWM0S0lmaXA1a2d0ZEZlX0JOdDBZMGxXbWZwYkhMaGtWQ0NFaEZwVFBqT3FrdDJnQndqYzI2Z0d2d0hWeHVEMXpBWTFhY2FzZjFQREdOQ1FtV1V0M0EwRExVOG1GaHlScnpVSU1mQ1kzQnczeFlvRlZFRVE2TlhZcWstc2ZzTTlfcEdtNzBPZFpZdWJ0ckptWTZlM1dtamt3MXFmRTRkcUtrbS1LVk12bWIwSHNySlpZaVlXTFBV?oc=5",
-        "domain": "www.wbir.com",
-        "publisher": "WBIR",
-        "publisher_url": "https://www.wbir.com",
-        "language": "",
-        "seendate": "20261202T235000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Idaho not under consideration to host new nuclear campus, DOE says",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWE4yZ2doOHZ3LXNBazl5aFFpb3V0UkJ3bndoSGo3eXdnRjRaS09XRTBKNmFMbXctVmY2NHdRcnlWeXFFQ2Y3bGpYQV9NbU0xREdGNzVNZXZ3cjRIdV9iMU5oUzlMS21oT1JTM1MzYTFnWDhrOWx5a0pQc25uZlVTRG9mUWZlYU4xalBhcWdWYXlfVnRDcUdaaUx1b1RGNVNObFVxTFJYMA?oc=5",
-        "domain": "www.newsfromthestates.com",
-        "publisher": "News From The States",
-        "publisher_url": "https://www.newsfromthestates.com",
-        "language": "",
-        "seendate": "20261202T180002Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Oklahoma selected to host one of three federal nuclear campuses",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcVA0VFlzYXExT3l4WmloUGVLVFVNdjdlR2tFekVqR3l4Vk5rRnQ0M1R0MWZTTXoyeF84VFR4TlJaRlY3WURiX285TXlaaXhuY2dHV3dCMnl3WmxsQTMwcV81QWcycnlYRlhoLVpQSEhvVjF3WUYxbXhwTHdIaEZfYy1JWWU?oc=5",
-        "domain": "journalrecord.com",
-        "publisher": "The Journal Record",
-        "publisher_url": "https://journalrecord.com",
-        "language": "",
-        "seendate": "20261202T164048Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Mason City considered for potential nuclear power plant",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN3NHWndtTEJReGI2ZFcxUjQtMFVMUlFEQzkwcVpCc2lKUHpaeEg4bnNtWkZFNkUtZkJZdjJXekhzVEkyV3g5S1p6emNNLWx2M3piY0pmN1hCdUpTTFR1UDdkanc3WHQxUmlvUWlIc3lMSjliMDlSZFNnM3dTNVpaUmc2NktYZlBLbHUwbGRMeVkzdmplXzczZA?oc=5",
-        "domain": "www.kcci.com",
-        "publisher": "KCCI",
-        "publisher_url": "https://www.kcci.com",
-        "language": "",
-        "seendate": "20261203T005600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Tennessee ‘moving forward’ as the host for a major nuclear campus",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdi1OMkI2RWsxUTZaNHMzZHlZMG9XbkVDYjNtMFBQNGtQZTBzZGE1Tl9QWFQ3bjBlQWJRdzFGWm5fOGMyT0VEMlhsRWdodE1ndkszLVBwU1JNVFBSQ1I4b0pXdmlybTlQeGp1S3Q5RElWVzBSZENhWVc3aXVNZkFfeEdMLUI4QjllemtrenNTTXpUNU1vd0V0ZHBXNDlnVjJrVHJkX09jOGtfNVJPRkZvcWl2dnRGaWl1dlhBVk9FS0FBWVJHR2dZWGNwajNOTHdsYmdKWWtn?oc=5",
-        "domain": "www.knoxnews.com",
-        "publisher": "Knoxville News Sentinel",
-        "publisher_url": "https://www.knoxnews.com",
-        "language": "",
-        "seendate": "20261202T212500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Oklahoma among 3 states chosen to host nuclear campuses, US Department of Energy says",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUExEbXBySFAtckdfYktXSjFPcUFBYThLQ2Zubnh0cy1mN0pXSG5mZGx1YmhNOWdpcEdrTDgxZGFIUTAxWEFmNHJ2MnB1Ti1mTDRmRmJsTzlrTHNzbWxiTWtyejdmNWYwcVNtRzZLMFpPcDR2ZzZpUUdPbWRjM2pReXhkbWc?oc=5",
-        "domain": "www.koco.com",
-        "publisher": "KOCO",
-        "publisher_url": "https://www.koco.com",
-        "language": "",
-        "seendate": "20261202T002406Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Oklahoma chosen for nuclear campus, sparking debate over jobs and safety",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQmpscGY2VTFmQnZLeHE2emdvUEV3WTBNelIyVUVoTGhZTENaWDFYWjIteGpGWFg4RC1fWWt1UTNGUXVpT0hVNXp2M3MxU2VfNkZCRHBQTi1Rc2xCMW1ZX1U2R05jR3ViZVdDY1lGMEI2Q0w4RXl3V05WZS1kOW5xdmhYWEYydXJKQmlaV1lUSnJZbzl0NXh4X2hFRGs?oc=5",
-        "domain": "www.koco.com",
-        "publisher": "KOCO",
-        "publisher_url": "https://www.koco.com",
-        "language": "",
-        "seendate": "20261202T231510Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Floating nuclear power plants could lead maritime adoption, panelists say",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRE15UXFqRG9yV1hQRDZUSHFudGFodXNNOE5VMXoydGg0R2ZhMEpiMVBFc3lQdWxwMm9FTmpsYmhkRGpIX1JXZ29pUUFiS01WRUpSekxJa01LN0FzWUhPQzBobWhsZ3FxdWRhbnRxaU9sMUU4aXI0NzFkNGJ6bWhrSFlOWDFJU1k3X1FUM0NQcTBhMi16VmFfUnE4cnhUQQ?oc=5",
-        "domain": "www.workboat.com",
-        "publisher": "WorkBoat",
-        "publisher_url": "https://www.workboat.com",
-        "language": "",
-        "seendate": "20261202T215511Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "New 3D Platform Could Make China's Fast Nuclear Pipeline Even Faster",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0QyeFJoMWpFbW1aenlMWE1GX0lfNlZRTDAwc3RiZHlETl8tOVNaQmtUOFFBVnRGcVI1amhFUGZGNzBOQTRyRlhjVTFaTVFUN21yREs1SFFWRzRJal92Z0E3aXJCbGlFZUNycXJZdERXeXVUa3B4YlRsbmFpS214elRYWjVnM0xqeU9yQzJ4Wl96UXZLTjA5Y3RjcERuanBOWEV0TkVWSDFXSUtVN0c3VzVQUENVZ0ZuYl9JZUVaWjY4aXBs0gHKAUFVX3lxTE9NUnUzemJNQTNTV1ZlQ3NxVHB0Z2xZMTFraFBVa0JCR0d4UEp0bmpScmNZaEg1RmliZFR6dFoxV1Nlc1JmM0xWcWxwamRaMEs0OHBRcXA3bkdMelF1S3JaVUdfMUxCejIxeGVHcndiSi1GWjNrMXQ4c0hhSEg0VXI3WklHSDVSbktCMExOb09vNTl4eUNJZU9VNVJwSGNWd3A4c0Q0RXZ2ZWJLRnFPSHd4NXRnWWdIdGNXblpWZllBZWliaDZxMVo0a3c?oc=5",
-        "domain": "oilprice.com",
-        "publisher": "Crude Oil Prices Today | OilPrice.com",
-        "publisher_url": "https://oilprice.com",
-        "language": "",
-        "seendate": "20261202T220000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Scientist warns Oklahoma could be 'played for a sucker' over nuclear waste",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iSVM1RFJ3OHM1eGhmLVlMVjVkSnhBeHN4NjlrY0hfdTFWYXUyY0xwYWRSX3lZRjJRS2NCNGV0MXQ5TkNrZ2JQWGxiUG04a1hfdkhwMXducDVadEpsbUJpVHpVa1lJMHFuSkxpTkZjWjcybFVfTERB?oc=5",
-        "domain": "www.koco.com",
-        "publisher": "KOCO",
-        "publisher_url": "https://www.koco.com",
-        "language": "",
-        "seendate": "20261202T221300Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "WCC joins interfaith statement on the prohibition of nuclear weapons",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUUJqQVlzSE1YVnBrWEE5X1dtdF84RWRCeXBteTVPZFZIUm5KUE9QemtoQzlodUw5ZWZDV2dsbnM0RDZBUjJFT004dnhjS1lyVEp1RFp6MmYxekZqYXNtWEQwLXZjQUdvaHZRU285b3Q1Z0xCVkp6Z2lZSDdIODY1ZmVYVGgtLWVlWUtEVmNSUjJjODNhTFpwM1hSLVdSOFNm?oc=5",
-        "domain": "www.oikoumene.org",
-        "publisher": "World Council of Churches",
-        "publisher_url": "https://www.oikoumene.org",
-        "language": "",
-        "seendate": "20261202T091609Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "At the Pier, Off the Grid: Carrier John F. Kennedy’s Nuclear Reactors Power Naval Station Norfolk",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRzNjV1c3d3BzVGREMnhpMDVRejNpbDhCQnREM1hESjllMFFlaXdUU2JBUG9NWFB0d0g1MDVlTl9XMVhrOHpQQzFPYXpjOFlSaUxhaWNfdENQejg2TnJBSUdpWTQzcGlxS0F0YXFtV0x6MHNfcEk4SndGcXBLaUNjTC0tOV9halJVeXhoXzF1ZEQ3NE8xTVJQLW45ajhEMjRxaC1kT2VKQmJyc0Z4ZjRuUERyeDZrbnpvUS1yWVNONExGNUpw?oc=5",
-        "domain": "news.usni.org",
-        "publisher": "USNI News",
-        "publisher_url": "https://news.usni.org",
-        "language": "",
-        "seendate": "20261201T205800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Florida company examines Cerro Gordo County for nuclear generation",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVU5YUk1DSmw4YUs4b2laOWlLWUJycGd3dEc2WkVlbTNmcjRlNlVhaEgxQ2ZDNG9jMVg4SWYyZEdNeTJVaVJERFVwRlExTGFid0RwczJadnFnNTRRTEtRbDRoZGFTa19iMURKMmtGQkpENndVT2hNNWs5UHBfbGdRdUhkNEVxc3pUS29fZm9wb2VBZWRJZjNDaFRmWjczb1JXby1MUkpxWlNWNzVlNENxZ084VldscENYcFFMRFYtVEZMSlRONHd2U2tR?oc=5",
-        "domain": "www.clreporter.com",
-        "publisher": "Clear Lake Mirror Reporter",
-        "publisher_url": "https://www.clreporter.com",
-        "language": "",
-        "seendate": "20261203T062220Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Ranking 3 Nuclear Stocks By How Soon They Make Money: Oklo, X-Energy, and BWX Technologies",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa01PbGt4YjRKQzJPdnliWFRwVUlNRURHdFNfeWdzVkdGS2NydnR2eWZ4NFVuMUU0WFE1d2QzbE9SY0U1WUd2bk9ZMmNreGl4dFFOOWF2WENnVkVQVnhXdUpYRlVqQ1VnYlRXRzZxcVlkY2tuLVFmSVdWVm9EZzUxYURKX0FFZVl5VnN6cVNwLXM2NTE5RGJWaUE5RmNmXzJsV0pZeS1oVFVpa0Q4a3VTdGdPN2V1blJLZkRxckRXVlZuTlhZak5vV0dR?oc=5",
-        "domain": "www.fool.com",
-        "publisher": "The Motley Fool",
-        "publisher_url": "https://www.fool.com",
-        "language": "",
-        "seendate": "20261203T000500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Raytheon awarded contract to develop submarine-launched nuclear missiles in Tucson",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOODA3dlRTN3paVWZYRGNJWF93QnlsNHp3SGlxUmpaRHNFemFyaENxeTBIekpYU2daYzNaU0RDcnhtTkhXR0pzc1R3UUFDMHBxLXlXcVdrZDZReU5ibGotd2NXam1iRC1ESEhWU3p1aWRpZ3ZPYXo4YkJiS2F2VXdheF9yYmJRNjZNd3lSSGgtU1VkWWlMQjFoN2h0MUg0M09jbVF4RHNFWGdtT0pqS1RYT2JUNWVwZzV0N3ZaMmVlRU0?oc=5",
-        "domain": "www.kjzz.org",
-        "publisher": "KJZZ",
-        "publisher_url": "https://www.kjzz.org",
-        "language": "",
-        "seendate": "20261202T212800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Exclusive: Marine nuclear startup lands $75M",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lZ1FjMWp6aWRaWnR2ZXpMSXFXNlY2Z09BYUpzY09sY1N1WXZTNkpmY1k5bU92OVJZTzJXMWhzaHdtZXZMT1lIYUQ2ODVVd0F6emxmZmJPNk5IZkJFSE9ObHRIN0M5cERTQkF5QWVYS3l3UEhIdVpuQmxXLXEwZ1U?oc=5",
-        "domain": "www.axios.com",
-        "publisher": "Axios",
-        "publisher_url": "https://www.axios.com",
-        "language": "",
-        "seendate": "20261202T202808Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "A number of Oklahoma cities explore hosting proposed nuclear campus",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRElUNm5xVjJQYWhFdS15SmxvbkZuZTlmQ09wSGZUbTExYnlrS2FZeUxpc01zejczbDNoWS1Ed0FiVUVrNzZCLXBGZmVKZzBZTlNJbFF3YU1VSU43WGJPRFo0UjJoamJBeWZSekhJWGlDLTlUYnlNcmNJTTRoc0hKbTFKanBvOEhaX1BtNHN3?oc=5",
-        "domain": "www.koco.com",
-        "publisher": "KOCO",
-        "publisher_url": "https://www.koco.com",
-        "language": "",
-        "seendate": "20261203T000900Z",
-        "source": "GoogleNews"
       }
     ]
   },
   "events": [
     {
-      "title": "IAEA Mission says Italy is Committed to Improving Regulatory Framework for Nuclear and Radiation Safety",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNzBuY0tzcGVIbXkzTGZBSnMzRmpPSWlXdkRWS05WUHhQNEszLTFSR1FURktfQ1JWMnQzcXRyMy15UGZlTWdVY0Vab0Q0NUMyM2RRaHNia09vZjZoLVpzb1FTMk1kdEs1QzlqRWp3UGlpRTJPWXpDQ1JWLUl0WW5JWnpNWE1acXJvb2pSd1g0bUVXeDRoekZDcHpha2hpV2FZZ3R4d0tyXzdIa2dvclBVSWtiWjdwVG5WRFp1ZDlXT2s5NDk2aFhKWVdmdEE0VU92Uml2Z3NXMnMtUElLRlVQZXJSUQ?oc=5",
-      "domain": "www.iaea.org",
-      "publisher": "International Atomic Energy Agency",
-      "publisher_url": "https://www.iaea.org",
+      "title": "Congress Should Reject Donald Trump’s Nuclear Deal with Saudi Arabia. Here’s Why.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDNPMWs5LUpFeTB5cWY3TGhEOXdSZV9HZ1NiZThhRS1EZWtCcDNXZUlmbzZnZm05ZlpPMzFCWnJFTVNfNTBwVGM4NlVITXZ4MXJ2Z1N2aVhlUmszcWZtMTZYZ3Q1T3lfZ3JwRWI4U2ExVkVoZ0dUQmRia2Z3VHE5TExxWGRsQ00xWVZOQU5WQm04WXU3c1BwMUdsUzBOUG9rOGQxeThQUUg5LVZrbk9mUmpBQjlOcXdGSFc3dVEyWkxuUQ?oc=5",
+      "domain": "nationalinterest.org",
+      "publisher": "The National Interest",
+      "publisher_url": "https://nationalinterest.org",
       "language": "",
-      "seendate": "20261203T055518Z",
+      "seendate": "20261203T160221Z",
       "source": "GoogleNews"
     },
     {
-      "title": "EXCLUSIVE: Duke moves to extend life of North Carolina nuclear power plant by 20 years",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYldOSmJKelVwWmo3aC13VE9nQjVqbHh0bk9vWEdRaHRDWFZSV04ybldEaG50bDlpSklva1I5MXVkNldweFM1UVViYzRrTEZVSzZPTDZ2dDktTW9HYUVEMUJjSlMyaUMyR3VNbE5yQ01fdjFxcHFrRkxkb1N0VTIwTGJHWl9abE1TVFlHbFlRR004bnBGLWd5cTJ3NjRURURFVmxfdTNzU1Y0MnNTalpfSUZBN1RHRUd0ZmlfSEJn?oc=5",
+      "title": "IAEA expresses concern over Iranian underground uranium-enrichment plant",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTmNnWldjYVNZTG10SDdQaU5tdndhdXRIeUpOZUM0b3hFa3Y3djBtVHJpRndGZWJRa214TnFwLWp4MThHT2o5R0R4NHZBRDBENmVWV2ljZE1PdmZPcHhmMGhiXzMzVTR6TVJ1LTRETzNyX1NfbnRhUWs3QnR5M3pOTjdRS3VBQjdYckJINmJTMDVLam9kdWthRmpuOFpvQURVZzN6RlRjdDQ2WUJwN1FDbXJiUWQ4ZWZUWFJtdVNWMXVYVVRG?oc=5",
+      "domain": "www.thenationalnews.com",
+      "publisher": "The National",
+      "publisher_url": "https://www.thenationalnews.com",
+      "language": "",
+      "seendate": "20261113T080000Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "IAEA says North Korea is expanding uranium-enrichment plant at Yongbyon",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0Q4Sk1xb2tRUUdUMHdVNm91OGZEeDMwTkV5dlFfTTI3QXB4RUFuUERvSmpIQXAxRVpiVENsUGt4eWE3My1EU3Jxa0hOY1pwVDlSVHJFVDFJZ0N5WEFZbnZfeDg3WUwzSUVnUkdoSE02SUZ2N2t0R3I2emNZampxMlJiaDFsZkpGc2FqcE1Tcll6TzFVZlVwRkpfNnM4Z2VuX1NESTBBSVpCSGVUT1pMbnN6YjViYzA?oc=5",
       "domain": "www.reuters.com",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
       "language": "",
-      "seendate": "20261202T214800Z",
+      "seendate": "20261118T080000Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDZ4enZ2VjR0b0o3ekc0WE52ODc2Y09kNG5obFNScjBIY194OE05LU5lTUsySWxQaUxaQmNleE9wa1ZOSTVwVzNqc1RDcTk3WVhycHJXeWdDVzBPLTdMdnJ0WEJJbkhGRThMMUUwZFRBUXpZRW8zdTgyTkVBX3JlcXE4bS13bllXeHBtYmczYkZpMndxbndFZ3hJZlVrUmpuLVRnQXUzdDVmMmVIdXNaMGdIQXhVbEZh0gG-AUFVX3lxTE1VMzdLZ0lQdk0yRjBGQW5VSGtMbnVCT1gxMFlwQ296a005NDRwUzY1cFp6MEdBbFZmaU85S1o0Q1ZTQWRCYjRTRUpOT3NHaWtvZ1o5ZHFfZklzWlNqRGQyWHdyS1FJVjJ5LUtrOTQzUXhEMjdWOVhXQVlVal9tRWxENEMyTjltNmF0WlZKWDNLN0pHc1VIQldvSUNMWFFIYTlRbkU0dkdDSll2T0ZxY29KRHplSFQwUjlYeEhhZ3c?oc=5",
+      "title": "Explosion at Russian Nuclear-Research Facility Kills Five",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnFuNklsWmprbTRlQ1NEWHAtanU3UE81ZWtKWVNfeHNaZzBfN1MzckJKenQ4eF92WC1HRXhSMFpxZG5KaHVUdjJGYXlJam9HQW9senVlX0FCYzhWRHlkS3kwbnN4MWVjc3hDNkRYamxZVy1EdTdlbHVDekdYT1BfS3hoVDVFMzVsR2tEVkFzQzhVdmduSFRlTmc4V2tBU1pj?oc=5",
+      "domain": "www.wsj.com",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "language": "",
+      "seendate": "20261204T174300Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5",
+      "domain": "www.reuters.com",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "language": "",
+      "seendate": "20261204T145919Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "What to know about the mysterious blast in Russia's secret nuclear city",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUGZkNk5SV19LQmtCSkU3b3dlMTF5SkhFUjVTUHdMSWpHZURJeUx1ckF5MHM2OEMtd29VVTFJem4yUWFQUzh6SXdGTEdTUVQxYVpxQ2pWd1FmOFRqdmNVVGRXbGhHVEhUYnM3emlmcjFPN2xhSm9HZ1JVUjZKdmhMMTNMd0NHTUk?oc=5",
+      "domain": "www.axios.com",
+      "publisher": "Axios",
+      "publisher_url": "https://www.axios.com",
+      "language": "",
+      "seendate": "20261204T171942Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "5 workers killed in fire at Russian nuclear weapons research center",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3dvanJhQzhOYWZfaVpHYlg1d2gzT3FGb1RHajBBTlI2TC1qMUF0NXFSMi1uOXdqUTVOeEVodzVzQTV1WFl2VmlrdmV6M2pWNXZnX2RGa3JEQktydVhoM3ZrUUJsVENpWmJRR25iamxocVlrRE5NdDViZlZCX2lfa2xBZ0RONldFcXRzRnF3eXgxa2o1OGdVQ3c3aEllc0hEQjkwNGZjUkYyRFXSAbABQVVfeXFMTnd2SWNlYW5XZnlxU0VPTG5xV195cGQwU2Y4anFRYndINmNNRTU4azlEVzJwSXRkYXpEWlNCci13UGFNNUpkVjRqMHFpalJCcXFvTFBIR1ZIWUhzRWt0bVB4UVN3U2d3UEpNem84eEsxSHZtSk1senk3bHJtaE80dTJsVk9YcklQUmZhTzZfbU1saDVIQjhmTHJidnVKUkNIVy1aSF83c2FMU3Q3Y0ZDNGM?oc=5",
+      "domain": "abcnews.com",
+      "publisher": "ABC News - Breaking News, Latest News and Videos",
+      "publisher_url": "https://abcnews.com",
+      "language": "",
+      "seendate": "20261204T190620Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbUlROWhhVDBPNHBacmtrWTJ2ZE9wRGd2dmwydkdiUHJmbXd3S1NQWUJDWFNuN25tQnRMVHdtQ0d6dGdaajZTMld4bzBCVll6MWJzWWtPYzBpbHc?oc=5",
+      "domain": "www.bbc.com",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "language": "",
+      "seendate": "20261204T154138Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Blast at Russia's main nuclear research center kills 5 employees",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc3d2bTdOdkluS3BacDlvbXcxblo1czZ1NjQzTk5sMkhMNmRreUtpOGpiTkNKdUt6WnBZMlY4ZFp2UGpuR0ZoLXFZb1NxTEYyMG1hTVB2cVBLUTVfUXBxNXp5cnZIMG5tRGdtQ3hwOGhiclNvcGoxVmw3U1FkeDZZRjhpTDBhWllXeVNLblFteG1aM2Y0bld3dXg4VdIBmwFBVV95cUxORkd3RnFQTGJyckpwQ3B6cHdiT1RTOGpCUHlIQTVfdG0wLUM1cjhyU3VyVjhfN3BFc2d1d1ZUMURPUGlwcGJnWms4eUtSV1RsLW40VnNTS01oLXVKU0ZmY0llUjVlZ1VIck5nQ21ZSzVyd19IMFA4dWJMaC14c2RsSnBUUE9OamJZLW44V2xDd0tYLTVDY2ctM056dw?oc=5",
+      "domain": "www.dw.com",
+      "publisher": "DW.com",
+      "publisher_url": "https://www.dw.com",
+      "language": "",
+      "seendate": "20261204T182230Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5",
       "domain": "www.aljazeera.com",
       "publisher": "Al Jazeera",
       "publisher_url": "https://www.aljazeera.com",
       "language": "",
-      "seendate": "20261202T224215Z",
+      "seendate": "20261204T144528Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Feds select Oklahoma, 2 other states for future nuclear energy campuses",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWtyRDFCVGhrSDB3ZlVEZTVwcWVKQm90SzdXR0tZRm1ZamdqRDdzUXJvM1lyMWJsZUd0ZlM3YWliN291UHBJeWxqQ05yWjZ2TTlRYlU5dVlEOWVvdXhIam1wa2ozSy1yZjNtU1gxX3hIWXpQclNKcGJpMkE2dTBxT1E3a0oyVlA5UjZZMEc2aTRjZDAwOXlnN3JCbTFCdFlTRl9HQy1sSkVhR1kz?oc=5",
-      "domain": "oklahomavoice.com",
-      "publisher": "Oklahoma Voice",
-      "publisher_url": "https://oklahomavoice.com",
+      "title": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlQ4TjFqYm9JTTdSZkJFenBlR0ctWnhBZDlQbklzX0pIbGpJbmNsWHZjYzJPcDJ2dHgzdWZQTTQ3Y2NEeWpKdjE1RVM1elRhRlh1cDFkVWZSR3ZrRmU0Wml4cG5WYTFNZG5nN0V1LUdZZ2p4LWlTT2VKakwxSUVpUXgxeHFraVE2blZ2VG9BNlRrSm8?oc=5",
+      "domain": "www.washingtonpost.com",
+      "publisher": "The Washington Post",
+      "publisher_url": "https://www.washingtonpost.com",
       "language": "",
-      "seendate": "20261201T230102Z",
+      "seendate": "20261204T205716Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Louisiana misses out on nuclear campus, but state officials see promise for sector",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qNGo4NVJYc2hDaXpsOHdEZ2NvU1BzQ2w1N1lrVmtOd1A4SFNJT2xVRC1jZzNNT0RyY09RcWFCbWVoWGxpVEJBNFRaQ0xCNUpPOG5VSEZ0MGFsVkNOelB4YlRKR2xNNkla?oc=5",
-      "domain": "lailluminator.com",
-      "publisher": "Louisiana Illuminator",
-      "publisher_url": "https://lailluminator.com",
+      "title": "Five workers killed in blast at Russia’s main nuclear research center",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSDVMSDZZdUtCSHp0SDZ5bnBqUi0xV0tqbXlCdXgyZ0NyQzBuUVVJcURPZk5PNzd3b1BXYW1aWDRvWnBKSzFJcmRpYWJUaHJLYThkYWJUUE0zaGVtR01IVkNWNnNCZVdmcVVUZl9BQ0tDQ3drVXE1NzlzeEpUOXJMVkNnVFVibTJuSkJOYUZQczFhMGhvai1pVDVFNWIxVUNjMDcwaGFqOFNaN0NOODdLanNfRXN6Vmc?oc=5",
+      "domain": "www.nbcnews.com",
+      "publisher": "NBC News",
+      "publisher_url": "https://www.nbcnews.com",
       "language": "",
-      "seendate": "20261202T190509Z",
+      "seendate": "20261204T102902Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Idaho not under consideration to host new nuclear campus, DOE says",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcTAyYWdIZVNEbTYwV05KR1RIUkhyN28wREJBZUR5NDF1T2pON0twQVA1a1ZmdlpfZ2w4TVJPQ1EybDR0bVpZb0ptdXdHMEVOOWVjZ1FFdk9DWkxhUW55dXlPVjJ3bUtZWFVEel9EZzRtekc2cmJpYXlPV2IzNEtzVmZxN3U2YkttcjJOc2dsX1lBSER4emdmcmxJeGlMTzdOVGo5T1NwaG4?oc=5",
-      "domain": "idahocapitalsun.com",
-      "publisher": "Idaho Capital Sun",
-      "publisher_url": "https://idahocapitalsun.com",
+      "title": "Russian officials say fire at nuclear research facility kills 5, media blame accidental gunpowder detonation",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUmFSVlRKQlhqOXVXcFBFRzVPM25CU3pKU1hwa3JITmlTQ3pmcWliTkxFX3dpc2lPWGM5LXpza2UyN0RZa2d0Si1HdC1keDZfamdWYU1pSU1hdmpDMjhkdEprR0haOU9YMGp6U0l1VXBkNXEtcWFWcUFoTFFUNXVVSGxR?oc=5",
+      "domain": "www.cbsnews.com",
+      "publisher": "CBS News",
+      "publisher_url": "https://www.cbsnews.com",
       "language": "",
-      "seendate": "20261202T180454Z",
+      "seendate": "20261204T112400Z",
       "source": "GoogleNews"
     },
     {
-      "title": "French parliament boosts support for survivors of the country’s nuclear testing and UK announces independent inquiry into its testing legacy",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQl9zUWo4OTFVSzJvYWd0Z1k5NEhodkZfb0IwOG9LbVBSSDZ4SHUtWUFMM0dMM0t6MDUwam1kcXpYM3pna1o3VFNtZ1J5aXlVQjdCcTVIT1k5WHFhZy1rQjJuNnJ6QlJSWEV0TzV2X3ZVMW5OZjFpY0t1ZUsycF9tQW5JY3JKeFFhNkxiUl81X2VndHBHdm5hOVA1eFM3YkZLN2JDcVBTSGIwSGJMUmI0Qmg4QkwweXlZME5vb3dVRE1ObnlpSWVQMVpTY3YtcHA5Ni02SkJGMDZ3U1lwOTU5OEZkOGhBaF9EQVhOejZQeUNPakZG?oc=5",
-      "domain": "www.icanw.org",
-      "publisher": "International Campaign to Abolish Nuclear Weapons",
-      "publisher_url": "https://www.icanw.org",
+      "title": "Five killed in incident at secretive Russian nuclear research facility, authorities say",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLUotVjEyaUJ4YXh2b3QwMGU2QUNoemZQQVB4b1pDbkU4NEJfSXRNRzZoaGtXZThadzJrSlh3RGVMMXlSR1hfSkR1S0tHZnZHYjNXZGJVcGxUM2FPSGtSb2xJUkhtYWRNaF9SWHNKQU5rT0ZMeUl0UzJtWld0eUdQTjlhU211SksxVk5Pcks0LV9Cb0g2eWE5a29LOA?oc=5",
+      "domain": "www.cnn.com",
+      "publisher": "CNN",
+      "publisher_url": "https://www.cnn.com",
       "language": "",
-      "seendate": "20261202T230307Z",
+      "seendate": "20261204T085056Z",
       "source": "GoogleNews"
     },
     {
-      "title": "STATEMENT: Archer, Hilbert Highlight Oklahoma's Nuclear Energy Opportunity Following DOE Selection",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yYjJ2OEJpQXJrME1DOUJnVU02bGFuMzFOdVU0UUlwNDhmeXNETGc4WDRuRElvT01FSmdQZC1DVng2VHV5bTlqOXJ1RU83VkpTU1U5UER5bnE?oc=5",
-      "domain": "www.okhouse.gov",
-      "publisher": "Oklahoma House of Representatives (.gov)",
-      "publisher_url": "https://www.okhouse.gov",
+      "title": "Five killed in fire at Russian nuclear research centre",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMksyR21zS0FUX3FmZHN3WEVmeDJMb1U4azBXbkdRdVFJVnBIdlVzeXpUOTR5TmNkaXlkUFk0RFA2UGJJUnl2QkMtNkpYeFVQRDI2WFVfeTAxN3dRY20yYzk1MVlYRFR5V29EQ05ESUZjdmdWRWdhZF85dlVyam1Fb1NZX1NpSE9WR0NqNzBhNzBFMFRyMDBON0dn?oc=5",
+      "domain": "www.theguardian.com",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
       "language": "",
-      "seendate": "20261202T180129Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Fordham Welcomes Archbishops Praying for a Non-Nuclear World",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbjd6NWhLRkZ2X1RNS1VkWlFUSDE1eWQ5U0hZbF9FeXduZEtlSVFfUHlWR2V2Z19SRjRkSUplaXhIVTNBek1NMzBYYlZJcmYzWVNPZHQ5aTdsZGZrUFgzSmxwUVZoTlRoNlgzTW41N3lpWkh6UFNHRE1KRTUwY2RYR3J2dkZack13aTlHM0liZ1owa2dRNE1KN3Q5OVpZN01qODZN?oc=5",
-      "domain": "now.fordham.edu",
-      "publisher": "Fordham Now",
-      "publisher_url": "https://now.fordham.edu",
-      "language": "",
-      "seendate": "20261202T211724Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Tennessee remains in running for U.S. nuclear waste site",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbTV0THNMZ0RtQWdlV0hqTXl5WHBiSVlUcFdjdG50TTFtV1ptTDlqMlZCYVRmOHI3VFd5Q21xR1AxZkxIZERaOUs5MFlVT1UzWWtFYVJXbV94bnFXV01pYVRPSk5Ranp1TU9WQVd2WThHN2xYTXFhTVcwVXJ6YmVXUUdEa2k?oc=5",
-      "domain": "wpln.org",
-      "publisher": "WPLN News",
-      "publisher_url": "https://wpln.org",
-      "language": "",
-      "seendate": "20261202T210142Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Maritime surges: Bluecore Energy, Tesser Atomics, Ocean Atomics, and ATLAS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0NzbENFbnlwLTBhaHVDSklzVlNmMjhxcDcxT042VFlzeXlmaHFRTUpTYlp1NkcwUkJjTHplWVBPSFJTY010dmliTlROU01HZW1qX01oMGMxbHZjNXV4d0dZOWp4dEM2WDhRNFZKT0ZvdlM3cVZxZkxVbVJ4TlI1bktyM1ozX240SFg5bDRSRmhtQzgtcTN1cld5TzlhMWxhckVGUVlraThuOFF0Y3c?oc=5",
-      "domain": "www.ans.org",
-      "publisher": "American Nuclear Society -- ANS",
-      "publisher_url": "https://www.ans.org",
-      "language": "",
-      "seendate": "20261202T200434Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "China’s Nuclear Buildup: An Old Strategy Facing a New Adversary",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTWh5SV9oejZiTmlRanRZQU50ai02RDBsajhkMVd5OEdGY2RsVFhkRE1pYldjXzlaZlYtX19YdUphQnVRcS1WazBhMWlRcklRZHBFTG8ySXBzUHJDR3dGU1hwRTJpRThfSVpfSkFVMG12cFl6ZWZYVUpueHpiRkl0SDVJajFmc2dsRS1vZWhhSWlGSmJSTHM4bg?oc=5",
-      "domain": "www.prcleader.org",
-      "publisher": "China Leadership Monitor",
-      "publisher_url": "https://www.prcleader.org",
-      "language": "",
-      "seendate": "20261201T100004Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "South Korea says China has not accepted North Korea as nuclear weapons state, Yonhap reports",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdEZDcV9jdXAxeU16aElSdHZzbV82LTRjNW5kam1fSDlVSlhhZlNia21IbkozcTRRZHNhZkg5UDhIRTZuNlFFNlUzazZxNDFjN1F4VTdnXzAxZXh6cDNiN0VJLUlJS3lSRnlqbk1CSlpTM0dvaWZBa3M3Z3FRUnh0aXo5Zkh6SXFlUXMzRFQ1T1JxRHFaczYtdjlEYVQxRVluV1QtUXdieXFvTVBkWVF5ZVJHUDVDd2Nydkw4TnhIZ1NIUQ?oc=5",
-      "domain": "www.reuters.com",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "language": "",
-      "seendate": "20261203T031200Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "New IAEA Agreement with Copenhagen Atomics Aims to Strengthen Knowledge on Molten Salt Reactor Technology",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVlBOX1BrbXdKelJEV0kyNTN4TVdETWNGSnpjRFh0cnlIa2FwaHhhT1hFSlhpdi1RVjctLWVJVEFlS0R1bmY0cmhwQ2l5bmpWdkluaWRETDY5WTVldXA0OWxwcFdsQVg3bFZDZWZrZ3pXeUlPMWhvZ1ZwenpoWUxMcGItdkRfTXhBNGJNMEZKRWJRUGZxR3ExN0gyOE1mczItOFlhenU0TEpLTVo4T1k5bElIa0JhZmUxR0I3WlhDVExNUmE5LTh5WUtPUElWN1cyRldmcGstVU1xUQ?oc=5",
-      "domain": "www.iaea.org",
-      "publisher": "International Atomic Energy Agency",
-      "publisher_url": "https://www.iaea.org",
-      "language": "",
-      "seendate": "20261202T133624Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Radioisotopes from Cold War nuclear tests serve as paleoenvironmental markers",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNHVLNkQ0QWZHQVhueE1CZURob2h1LU10ZHB5ZnZHSEsxdmtyeWdPQ0JzOTRrdG5ENDFtNmZFbk9xdWl5N0VQeVg4YURMTmVSaV95THRZUXhzci1TTDJUbnBvWHFidVBUaUhRZkh3aURYQzJZMWJ5LU1yZHd3ZkNtWEZpcGRRZFFwV211WkZJR1p0aGxteHczY21Sdk9xZzNfNmdURjBNcUppS3lsaHZZWDQzSGJKam8?oc=5",
-      "domain": "www.ans.org",
-      "publisher": "American Nuclear Society -- ANS",
-      "publisher_url": "https://www.ans.org",
-      "language": "",
-      "seendate": "20261202T181445Z",
+      "seendate": "20261204T084600Z",
       "source": "GoogleNews"
     }
   ],
